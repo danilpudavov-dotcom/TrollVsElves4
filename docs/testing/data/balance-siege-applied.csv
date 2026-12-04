@@ -1,0 +1,13 @@
+variant,seed,difficulty,outcome,seconds,destroyed,deaths,retreats,lowest_live_hp_percent,troll_gold,troll_spent,elf_gold,elf_spent,troll_xp,casts,purchases,path_failures,idle,troll_x,troll_z,troll_state,distinct_items,max_item_copies,peak_item_copies,explore_seconds
+current,2200,Normal,ElfSurvived,1200,4,0,5,24.34,1677.84,200,2831.5,3445,2375,68,6,91,2,-69.99,51.96,Attack,6,1,1,215
+current,2201,Normal,TrollDestroyedHall,495.9,5,0,0,42.12,1054.65,200,1743.83,2325,2375,42,6,67,2,-72,86,Attack,6,1,1,144.5
+current,2202,Normal,TrollDestroyedHall,933.1,5,0,2,25.27,1939.5,200,2444.83,2925,2375,72,6,83,4,-74,86,Attack,6,1,1,171
+current,2203,Normal,TrollDestroyedHall,490.25,5,0,0,42.35,1044.95,200,1737.17,2385,2375,41,6,69,2,-72,86,Attack,6,1,1,143.5
+current,2204,Normal,TrollDestroyedHall,501.3,5,0,0,34.86,1050.39,200,1761.83,2400,2375,43,6,75,2,-72,86,Attack,6,1,1,144.5
+current,2205,Normal,TrollDestroyedHall,680.65,5,0,1,27.61,1384.42,200,2042.17,2640,2375,52,6,65,2,-74,86,Attack,6,1,1,158
+current,2206,Normal,TrollDestroyedHall,688.25,5,0,1,27.17,1451.79,200,2071.5,2700,2375,52,6,74,3,-74,86,Attack,6,1,1,157.5
+current,2207,Normal,TrollDestroyedHall,493.2,5,0,0,39.18,988.41,200,1720.5,2285,2375,43,6,72,2,-72,86,Attack,6,1,1,144
+current,2208,Normal,TrollDestroyedHall,497.75,5,0,0,40.75,1062.52,200,1765.83,2370,2375,44,6,73,2,-72,86,Attack,6,1,1,143.5
+current,2209,Normal,TrollDestroyedHall,488.8,5,0,0,49.04,1086.2,200,1735.83,2380,2375,41,6,68,2,-72,86,Attack,6,1,1,143
+current,2210,Normal,TrollDestroyedHall,497.7,5,0,0,40.79,1057.8,200,1750.17,2325,2375,43,6,56,2,-72,86,Attack,6,1,1,144
+current,2211,Normal,TrollDestroyedHall,497.7,5,0,0,39.83,1056.89,200,1749.17,2325,2375,42,6,64,2,-72,86,Attack,6,1,1,143.5

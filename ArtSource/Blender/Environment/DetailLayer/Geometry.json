@@ -1,0 +1,52 @@
+{
+  "canopy_ancient_oak": [
+    1864,
+    1010,
+    444
+  ],
+  "canopy_autumn_birch": [
+    2088,
+    1150,
+    444
+  ],
+  "canopy_ridgeline_fir": [
+    1532,
+    502,
+    316
+  ],
+  "terrace_alder": [
+    1864,
+    1010,
+    444
+  ],
+  "slope_lichen_boulder": [
+    304,
+    148,
+    124
+  ],
+  "slope_split_shale": [
+    304,
+    148,
+    124
+  ],
+  "terrace_elf_marker": [
+    218,
+    194,
+    170
+  ],
+  "ground_fern_arc": [
+    224,
+    40,
+    32
+  ],
+  "ground_clover_mat": [
+    408,
+    192,
+    120
+  ],
+  "ground_tuft_dense": [
+    204,
+    72,
+    40
+  ]
+}

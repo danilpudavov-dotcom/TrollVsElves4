@@ -1,0 +1,270 @@
+{
+  "terrace": [
+    120
+  ],
+  "cliff": [
+    960,
+    320,
+    216
+  ],
+  "cliff_outer": [
+    960,
+    320,
+    216
+  ],
+  "cliff_inner": [
+    960,
+    320,
+    216
+  ],
+  "cliff_end": [
+    960,
+    320,
+    216
+  ],
+  "cliff_shelf": [
+    432,
+    244,
+    160
+  ],
+  "scree_shoulder": [
+    560
+  ],
+  "ramp": [
+    12
+  ],
+  "bank": [
+    792
+  ],
+  "bank_bend": [
+    792
+  ],
+  "path": [
+    60
+  ],
+  "old_road": [
+    1056
+  ],
+  "bridge_arch": [
+    2716,
+    2168,
+    896
+  ],
+  "bridge_flat": [
+    2716,
+    2168,
+    896
+  ],
+  "mountain": [
+    260,
+    144,
+    108
+  ],
+  "boulder": [
+    200,
+    168,
+    144
+  ],
+  "talus": [
+    396
+  ],
+  "rock_blunt_slab": [
+    504,
+    352,
+    232
+  ],
+  "rock_twin_spires": [
+    296,
+    176,
+    88
+  ],
+  "rock_rounded_moss": [
+    400,
+    264,
+    160
+  ],
+  "rock_split_granite": [
+    296,
+    176,
+    88
+  ],
+  "rock_layered_shelf": [
+    400,
+    264,
+    160
+  ],
+  "rock_ore_seam": [
+    286,
+    228,
+    140
+  ],
+  "rock_violet_shale": [
+    400,
+    264,
+    160
+  ],
+  "rock_warm_sandstone": [
+    400,
+    264,
+    160
+  ],
+  "rock_broken_crown": [
+    400,
+    264,
+    160
+  ],
+  "rock_low_scree": [
+    444,
+    264,
+    132
+  ],
+  "oak_adult": [
+    1996,
+    956,
+    436
+  ],
+  "oak_young": [
+    1996,
+    956,
+    436
+  ],
+  "oak_spread": [
+    1996,
+    956,
+    436
+  ],
+  "pine_adult": [
+    860,
+    580,
+    424
+  ],
+  "pine_young": [
+    860,
+    580,
+    424
+  ],
+  "bush": [
+    448,
+    192,
+    144
+  ],
+  "bush_berry": [
+    1060,
+    408,
+    252
+  ],
+  "grass": [
+    160
+  ],
+  "meadow_grass": [
+    352
+  ],
+  "fern": [
+    864
+  ],
+  "reeds": [
+    320
+  ],
+  "flowers": [
+    1064
+  ],
+  "mushrooms": [
+    714
+  ],
+  "stump": [
+    484
+  ],
+  "ruin_arch": [
+    1308,
+    1128,
+    500
+  ],
+  "ruin_pillar": [
+    704,
+    588,
+    332
+  ],
+  "ruin_wall": [
+    1140,
+    1140,
+    628
+  ],
+  "ruin_gate": [
+    1498,
+    1390,
+    694
+  ],
+  "ruin_sanctuary": [
+    2200,
+    1640,
+    952
+  ],
+  "ruin_fallen_arc": [
+    832,
+    768,
+    392
+  ],
+  "ruin_moon_altar": [
+    570,
+    522,
+    386
+  ],
+  "rune_stone": [
+    118
+  ],
+  "crystals": [
+    228
+  ],
+  "ore": [
+    190
+  ],
+  "log": [
+    344
+  ],
+  "firewood": [
+    576
+  ],
+  "torch": [
+    292
+  ],
+  "brazier": [
+    588
+  ],
+  "lantern_wood": [
+    660
+  ],
+  "lantern_stone": [
+    540
+  ],
+  "banner_elf": [
+    258
+  ],
+  "banner_troll": [
+    258
+  ],
+  "crate": [
+    960
+  ],
+  "barrel": [
+    248
+  ],
+  "sack": [
+    162
+  ],
+  "curbs": [
+    328
+  ],
+  "campfire": [
+    652
+  ],
+  "troll_hut": [
+    4688,
+    4472,
+    2352
+  ],
+  "shared_market": [
+    7086,
+    6246,
+    3302
+  ]
+}

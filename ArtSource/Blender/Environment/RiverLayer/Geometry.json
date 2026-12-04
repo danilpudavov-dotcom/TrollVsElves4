@@ -1,0 +1,57 @@
+{
+  "bridge_elven_arch": [
+    11320,
+    6540,
+    1932
+  ],
+  "bridge_elven_flat": [
+    11320,
+    6540,
+    1932
+  ],
+  "shore_moss_stack": [
+    400,
+    192,
+    160
+  ],
+  "shore_shingle_fan": [
+    400,
+    192,
+    160
+  ],
+  "shore_flat_ledges": [
+    400,
+    192,
+    160
+  ],
+  "shore_leaning_boulders": [
+    400,
+    192,
+    160
+  ],
+  "terrace_chalk_cluster": [
+    348,
+    148,
+    124
+  ],
+  "shore_cattails": [
+    564,
+    368,
+    172
+  ],
+  "river_lily_leaves": [
+    240,
+    40,
+    24
+  ],
+  "river_lily_bloom": [
+    744,
+    370,
+    216
+  ],
+  "terrace_yew": [
+    868,
+    372,
+    204
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "triangles_max": 12000,
+  "dimensions_m": [null, null, 2.2],
+  "tolerance_m": 0.02,
+  "ground_z_m": 0,
+  "pivot_object": "Elf_Pivot",
+  "pivot_m": [0, 0, 0],
+  "require_uv": true,
+  "require_material": true,
+  "open_meshes": []
+}

@@ -1,0 +1,1 @@
+{"name":"VS01.PlayMode","references":["VS01","VS01.Core","Unity.InputSystem","UnityEngine.UI"],"optionalUnityReferences":["TestAssemblies"]}

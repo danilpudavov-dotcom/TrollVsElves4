@@ -1,0 +1,70 @@
+{
+  "Oak_01_Default": [
+    {
+      "triangles": 5000,
+      "foliage": 4080,
+      "height": 12.0
+    },
+    {
+      "triangles": 2000,
+      "foliage": 1578,
+      "height": 12.0
+    },
+    {
+      "triangles": 500,
+      "foliage": 413,
+      "height": 12.0
+    }
+  ],
+  "Oak_02_Young": [
+    {
+      "triangles": 5000,
+      "foliage": 4080,
+      "height": 8.0
+    },
+    {
+      "triangles": 2000,
+      "foliage": 1580,
+      "height": 8.0
+    },
+    {
+      "triangles": 500,
+      "foliage": 416,
+      "height": 8.0
+    }
+  ],
+  "Oak_03_Ancient": [
+    {
+      "triangles": 5000,
+      "foliage": 4080,
+      "height": 15.0
+    },
+    {
+      "triangles": 2000,
+      "foliage": 1574,
+      "height": 15.0
+    },
+    {
+      "triangles": 500,
+      "foliage": 410,
+      "height": 15.0
+    }
+  ],
+  "Oak_04_Curved": [
+    {
+      "triangles": 5000,
+      "foliage": 4080,
+      "height": 11.0
+    },
+    {
+      "triangles": 2000,
+      "foliage": 1582,
+      "height": 11.0
+    },
+    {
+      "triangles": 500,
+      "foliage": 412,
+      "height": 11.0
+    }
+  ]
+}

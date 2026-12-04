@@ -1,0 +1,310 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bdbc6ec5513eb84f821b1003ae7673a, type: 3}
+  m_Name: MapEnvironmentKit
+  m_EditorClassIdentifier: VS01::Vs01.MapEnvironmentKit
+  atlas: {fileID: 2100000, guid: bb57d3844251a3040bf1a3384f2551c3, type: 2}
+  ground: {fileID: 2100000, guid: 9eeadeccee032fe4db20dfe4fe59e564, type: 2}
+  terrain: {fileID: 2100000, guid: 96da05d9794a99249aa5e7195620e391, type: 2}
+  water: {fileID: 2100000, guid: 68aa0badabf018240b73cf4cd25f7a10, type: 2}
+  flame: {fileID: 2100000, guid: aaad35fb9a87ba643b549ac617ac03f3, type: 2}
+  flameCard: {fileID: 4300000, guid: 14405cddf39a84d489bd81f6538a7061, type: 2}
+  models:
+  - id: bank
+    levels:
+    - {fileID: -5637475540165366315, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: bank_bend
+    levels:
+    - {fileID: 2734628435256354424, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: banner_elf
+    levels:
+    - {fileID: -4878935404626878130, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: banner_troll
+    levels:
+    - {fileID: -7120993962437839334, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: barrel
+    levels:
+    - {fileID: -62647972375308662, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: boulder
+    levels:
+    - {fileID: 1842946397038195282, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5081626648681849679, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4774143561421869114, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: brazier
+    levels:
+    - {fileID: 221728584345500700, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -8741161934158232387, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: 8749284096845034047, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: bridge_arch
+    levels:
+    - {fileID: 5166307486280972963, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 734543208030737359, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 4257962121391410375, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: bridge_flat
+    levels:
+    - {fileID: -3285393667937519796, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -7701621053995385432, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 4443116540327466048, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: bush
+    levels:
+    - {fileID: 3390426666467260048, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1183130789562819282, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -1528655044793863360, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: bush_berry
+    levels:
+    - {fileID: -6497414272798411788, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 6891560008654378725, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 7896456537436832052, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: campfire
+    levels:
+    - {fileID: -4868089301086516011, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -167296134710380594, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: 1707556900652614117, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: cliff
+    levels:
+    - {fileID: -7811859749560181873, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -7185201680053638641, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -8586732444778225931, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: cliff_end
+    levels:
+    - {fileID: 8794422504633440218, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 2344885649896114462, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -2899980072858660208, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: cliff_inner
+    levels:
+    - {fileID: -5272226455548172980, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 4490538345908152756, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1446054195487741107, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: cliff_outer
+    levels:
+    - {fileID: 5545600510221756179, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1257976570079469828, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5337658155563156393, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: cliff_shelf
+    levels:
+    - {fileID: -5373670258938202954, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5210164529359667602, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 7894176123913606331, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: crate
+    levels:
+    - {fileID: 3300501811098614008, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: crystals
+    levels:
+    - {fileID: -1779276652735284541, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: curbs
+    levels:
+    - {fileID: 6032684783320641281, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: fern
+    levels:
+    - {fileID: 4085044562656159660, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: firewood
+    levels:
+    - {fileID: 1255179384660112023, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: flowers
+    levels:
+    - {fileID: -5357053901361290495, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: grass
+    levels:
+    - {fileID: -1045932065134877193, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: lantern_stone
+    levels:
+    - {fileID: 6048164077839469813, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: lantern_wood
+    levels:
+    - {fileID: 4923258244519937059, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: log
+    levels:
+    - {fileID: -4182942256616061178, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: meadow_grass
+    levels:
+    - {fileID: -9088594280198141510, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: mountain
+    levels:
+    - {fileID: -8997120055964766224, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -3380108432186904274, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4351456005313952148, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: mushrooms
+    levels:
+    - {fileID: -1090865229649904734, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: oak_adult
+    levels:
+    - {fileID: 8492680895042888120, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 3997324263807039129, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 9219956359315310187, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: oak_spread
+    levels:
+    - {fileID: -2718231834601010336, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -1188281876585939723, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -9082589071520418637, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: oak_young
+    levels:
+    - {fileID: 5664276913234728155, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 7673940996295688303, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -814217028304751607, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: old_road
+    levels:
+    - {fileID: 2080611011727120310, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ore
+    levels:
+    - {fileID: 6261257787296935587, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: path
+    levels:
+    - {fileID: 5909925600332359352, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: pine_adult
+    levels:
+    - {fileID: 8199318479199773377, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 7418926723786307958, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1952447715863599528, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: pine_young
+    levels:
+    - {fileID: 7810722231191600790, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 8040311386248711066, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -8862018052874041424, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ramp
+    levels:
+    - {fileID: -615037904625133404, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ramp_ledge
+    levels:
+    - {fileID: -2963856819034870989, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -6032458980139428255, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: 7393392392552104033, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: ramp_moss
+    levels:
+    - {fileID: 1936499823448965984, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -941593090026285874, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -3453181231964219006, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: ramp_tread
+    levels:
+    - {fileID: -5902253156520303204, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -6113690307730304375, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: 715507425695170274, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: reeds
+    levels:
+    - {fileID: 5340699390969113530, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_blunt_slab
+    levels:
+    - {fileID: 8119062428793554396, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4400251379957479188, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 8916312180329295172, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_broken_crown
+    levels:
+    - {fileID: 5327640788245821914, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 331034093494747089, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -9169761889843141492, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_layered_shelf
+    levels:
+    - {fileID: 8298990660682963826, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 4311781085905241036, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -2096995272265378884, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_low_scree
+    levels:
+    - {fileID: -4204228727118076178, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4966015960216587370, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 2402606663822725409, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_ore_seam
+    levels:
+    - {fileID: -6295520606173611319, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4420232797126070599, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -8898659785942979022, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_rounded_moss
+    levels:
+    - {fileID: -3307598982440674220, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -2532162424777341087, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -2900900440900308955, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_split_granite
+    levels:
+    - {fileID: -3599529860623585015, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1152109665152556185, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5113320686885943916, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_twin_spires
+    levels:
+    - {fileID: 120510061243996484, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1468592502256040823, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -1098154797985135167, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_violet_shale
+    levels:
+    - {fileID: -8395719908397532073, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -1559669931879584316, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 64742745079554912, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rock_warm_sandstone
+    levels:
+    - {fileID: 9079806452777328642, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 2160136775602164833, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -6740180331369767517, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_arch
+    levels:
+    - {fileID: -7321984437068559012, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -3473720568618810200, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 6788779005028300574, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_fallen_arc
+    levels:
+    - {fileID: -1010551966078310477, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5175034816581146092, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -708704798377179408, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_gate
+    levels:
+    - {fileID: 4001829055666177969, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -7878602481217975594, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -5207933609250968982, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_moon_altar
+    levels:
+    - {fileID: -2727813804799056698, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 3675985239334695172, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -755616359490642498, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_pillar
+    levels:
+    - {fileID: 1303829327743101947, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -4846866997898667713, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 8693998819936657255, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_sanctuary
+    levels:
+    - {fileID: 6635967575181291811, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 1133229634621177397, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 5390935873985245600, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: ruin_wall
+    levels:
+    - {fileID: 2926470116310377762, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: 7657303800615991647, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+    - {fileID: -2161485324451810086, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: rune_stone
+    levels:
+    - {fileID: -6599233500020913329, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: sack
+    levels:
+    - {fileID: 5800824071866431194, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: scree_shoulder
+    levels:
+    - {fileID: 1739612009776395203, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: shared_market
+    levels:
+    - {fileID: 82210941068624653, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}
+    - {fileID: 2788901838786755325, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}
+    - {fileID: -4294773025532275177, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}
+  - id: stump
+    levels:
+    - {fileID: 5238986964658646963, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: talus
+    levels:
+    - {fileID: 1780112876702586383, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: terrace
+    levels:
+    - {fileID: 4547920641317485177, guid: 7a2eb267edb618a459ff5adb9f09254b, type: 3}
+  - id: torch
+    levels:
+    - {fileID: 8211672224440248919, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -230262136698984113, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+    - {fileID: -6160502940079671326, guid: a1bf9dad1f1423941860959e2cc73754, type: 3}
+  - id: troll_hut
+    levels:
+    - {fileID: 3018891011825379298, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}
+    - {fileID: 1977823354975218724, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}
+    - {fileID: -4612743732932808226, guid: 98a3cba2882df254bbe21afe85c09cf9, type: 3}

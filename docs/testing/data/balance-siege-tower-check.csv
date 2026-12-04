@@ -1,0 +1,13 @@
+variant,seed,difficulty,outcome,seconds,destroyed,deaths,retreats,lowest_live_hp_percent,troll_gold,troll_spent,elf_gold,elf_spent,troll_xp,casts,purchases,path_failures,idle,troll_x,troll_z,troll_state,distinct_items,max_item_copies,peak_item_copies,explore_seconds
+siegeGuardTowers,2200,Normal,ElfSurvived,1200,4,0,1,24.1,1344.64,200,2860.33,3495,2375,49,6,123,1,-60,-29.96,Explore,6,1,1,764
+siegeGuardTowers,2201,Normal,ElfSurvived,1200,4,0,1,26.58,1393.01,200,2881.67,3520,2375,51,6,122,1,-60,-29.96,Explore,6,1,1,766
+siegeGuardTowers,2202,Normal,ElfSurvived,1200,4,0,1,26.92,1236.67,200,2772.67,3395,2375,47,6,125,1,-60,-29.96,Explore,6,1,1,790
+siegeGuardTowers,2203,Normal,ElfSurvived,1200,4,0,1,27.54,1191.37,200,2748.83,3355,2375,42,6,124,1,-60,-29.96,Explore,6,1,1,807.5
+siegeGuardTowers,2204,Normal,ElfSurvived,1200,4,0,1,27.23,1313.67,200,2843,3470,2375,49,6,124,1,-60,-29.96,Explore,6,1,1,774
+siegeGuardTowers,2205,Normal,ElfSurvived,1200,4,0,1,26.19,1139.12,200,2765.67,3345,2375,46,6,126,1,-60,-29.96,Explore,6,1,1,796.5
+siegeGuardTowers,2206,Normal,ElfSurvived,1200,4,0,1,25,1177.95,200,2748.83,3370,2375,42,6,120,1,-60,-29.96,Explore,6,1,1,793
+siegeGuardTowers,2207,Normal,ElfSurvived,1200,4,0,2,21.73,1360.57,200,2708.67,3320,2375,47,6,91,1,-60,-29.95,Explore,6,1,1,629.5
+siegeGuardTowers,2208,Normal,ElfSurvived,1200,4,0,1,24.99,1237.05,200,2771.33,3370,2375,46,6,121,1,-60,-29.96,Explore,6,1,1,783
+siegeGuardTowers,2209,Normal,ElfSurvived,1200,4,0,1,27.28,1261.44,200,2812,3445,2375,48,6,127,1,-60,-29.96,Explore,6,1,1,782
+siegeGuardTowers,2210,Normal,ElfSurvived,1200,4,0,1,22.3,1308,200,2860.33,3455,2375,50,6,115,1,-60,-29.96,Explore,6,1,1,762
+siegeGuardTowers,2211,Normal,ElfSurvived,1200,4,0,1,29.15,1271.86,200,2835,3455,2375,48,6,125,1,-60,-29.96,Explore,6,1,1,787.5

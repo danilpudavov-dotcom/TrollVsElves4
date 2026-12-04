@@ -1,0 +1,17 @@
+{
+  "TVE_Stone_Light": {"color": "EEE4CC", "roughness": 0.78, "metallic": 0.0},
+  "TVE_Stone_Slate": {"color": "777487", "roughness": 0.76, "metallic": 0.0},
+  "TVE_Wood_Warm": {"color": "825638", "roughness": 0.64, "metallic": 0.0},
+  "TVE_Wood_Dark": {"color": "4B3125", "roughness": 0.73, "metallic": 0.0},
+  "TVE_Metal_Iron": {"color": "484B50", "roughness": 0.43, "metallic": 0.8},
+  "TVE_Metal_Gold": {"color": "E4BC59", "roughness": 0.34, "metallic": 0.76},
+  "TVE_Cloth_Elf": {"color": "37935B", "roughness": 0.82, "metallic": 0.0},
+  "TVE_Cloth_Troll": {"color": "B73E32", "roughness": 0.82, "metallic": 0.0},
+  "TVE_Troll_Skin": {"color": "729B43", "roughness": 0.57, "metallic": 0.0},
+  "TVE_Leather": {"color": "75432D", "roughness": 0.66, "metallic": 0.0},
+  "TVE_Bone": {"color": "E7CDA7", "roughness": 0.63, "metallic": 0.0},
+  "TVE_Foliage": {"color": "5E7931", "roughness": 0.85, "metallic": 0.0},
+  "TVE_Crystal_Ice": {"color": "71DDE8", "roughness": 0.28, "metallic": 0.07, "emission": "4DC8EA", "strength": 0.35},
+  "TVE_Void_Energy": {"color": "9354CC", "roughness": 0.32, "metallic": 0.0, "emission": "B85EEA", "strength": 0.55},
+  "TVE_Lantern": {"color": "FFAD48", "roughness": 0.41, "metallic": 0.0, "emission": "FF8A27", "strength": 1.2}
+}

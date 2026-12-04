@@ -1,0 +1,599 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f753cbcda8068c4e9defceb79f666ec, type: 3}
+  m_Name: VS01Balance
+  m_EditorClassIdentifier: VS01.Core::Vs01.MatchBalance
+  matchSeconds: 1200
+  elfGold: 150
+  trollGold: 0
+  paidDamageCap: 15000
+  trollLives: 3
+  hallProtection: 30
+  hallRepairDelay: 3
+  towerLimit: 8
+  magicLimit: 2
+  goldPerDamage: 0.1
+  trollRespawn: 15
+  elfRespawn: 15
+  respawnHealthFraction: 0.5
+  deathGoldFraction: 0.1
+  repairRate: 15
+  repairRange: 2
+  cellSize: 2
+  iceSlow: 0.3
+  iceDuration: 3
+  elf:
+    hp: 200
+    armor: 0
+    speed: 5
+    damage: 0
+    interval: 0
+    range: 0
+    regeneration: 0
+    height: 2.2
+    radius: 0.55
+  troll:
+    hp: 1000
+    armor: 10
+    speed: 5
+    damage: 50
+    interval: 1
+    range: 2
+    regeneration: 3
+    height: 4.5
+    radius: 1
+  buildings:
+  - kind: 0
+    price: 0
+    hp: 600
+    armor: 10
+    constructionSeconds: 0
+    footprint: {x: 4, y: 4}
+    height: 10
+    damage: 0
+    interval: 0
+    range: 0
+    magic: 0
+    firstDestructionGold: 0
+  - kind: 1
+    price: 15
+    hp: 300
+    armor: 5
+    constructionSeconds: 5
+    footprint: {x: 3, y: 1}
+    height: 4
+    damage: 0
+    interval: 0
+    range: 0
+    magic: 0
+    firstDestructionGold: 10
+  - kind: 2
+    price: 30
+    hp: 150
+    armor: 0
+    constructionSeconds: 5
+    footprint: {x: 3, y: 3}
+    height: 5
+    damage: 0
+    interval: 0
+    range: 0
+    magic: 0
+    firstDestructionGold: 15
+  - kind: 3
+    price: 40
+    hp: 180
+    armor: 0
+    constructionSeconds: 5
+    footprint: {x: 2, y: 2}
+    height: 9
+    damage: 16.6656017
+    interval: 1
+    range: 8
+    magic: 0
+    firstDestructionGold: 20
+  - kind: 4
+    price: 65
+    hp: 200
+    armor: 0
+    constructionSeconds: 7
+    footprint: {x: 2, y: 2}
+    height: 9
+    damage: 11.1104002
+    interval: 1.5
+    range: 8
+    magic: 1
+    firstDestructionGold: 20
+  - kind: 5
+    price: 110
+    hp: 220
+    armor: 0
+    constructionSeconds: 10
+    footprint: {x: 2, y: 2}
+    height: 10
+    damage: 41.6639977
+    interval: 2
+    range: 9
+    magic: 1
+    firstDestructionGold: 20
+  - kind: 6
+    price: 55
+    hp: 240
+    armor: 0
+    constructionSeconds: 6
+    footprint: {x: 3, y: 3}
+    height: 7
+    damage: 0
+    interval: 0
+    range: 0
+    magic: 0
+    firstDestructionGold: 0
+  - kind: 7
+    price: 45
+    hp: 230
+    armor: 0
+    constructionSeconds: 7
+    footprint: {x: 3, y: 3}
+    height: 6
+    damage: 0
+    interval: 0
+    range: 0
+    magic: 0
+    firstDestructionGold: 0
+  upgrades:
+  - kind: 1
+    level: 2
+    price: 20
+    seconds: 5
+    hp: 410
+    armor: 8
+    height: 4.5
+    damage: 0
+  - kind: 1
+    level: 3
+    price: 32
+    seconds: 6
+    hp: 600
+    armor: 11
+    height: 5
+    damage: 0
+  - kind: 1
+    level: 4
+    price: 60
+    seconds: 8
+    hp: 790
+    armor: 14
+    height: 5.5
+    damage: 0
+  - kind: 1
+    level: 5
+    price: 85
+    seconds: 10
+    hp: 1000
+    armor: 18
+    height: 6
+    damage: 0
+  - kind: 2
+    level: 2
+    price: 40
+    seconds: 6
+    hp: 200
+    armor: 2
+    height: 6
+    damage: 0
+  - kind: 2
+    level: 3
+    price: 70
+    seconds: 8
+    hp: 260
+    armor: 4
+    height: 7
+    damage: 0
+  - kind: 3
+    level: 2
+    price: 28
+    seconds: 5
+    hp: 230
+    armor: 2
+    height: 9.5
+    damage: 23.609602
+  - kind: 3
+    level: 3
+    price: 44
+    seconds: 6
+    hp: 290
+    armor: 4
+    height: 10
+    damage: 31.9424
+  - kind: 3
+    level: 4
+    price: 75
+    seconds: 8
+    hp: 360
+    armor: 6
+    height: 10.5
+    damage: 41.6639977
+  - kind: 3
+    level: 5
+    price: 100
+    seconds: 10
+    hp: 440
+    armor: 8
+    height: 11
+    damage: 52.7744026
+  - kind: 4
+    level: 2
+    price: 36
+    seconds: 6
+    hp: 250
+    armor: 2
+    height: 9.5
+    damage: 15.2768002
+  - kind: 4
+    level: 3
+    price: 52
+    seconds: 7
+    hp: 310
+    armor: 4
+    height: 10
+    damage: 20.8319988
+  - kind: 4
+    level: 4
+    price: 85
+    seconds: 9
+    hp: 380
+    armor: 6
+    height: 10.5
+    damage: 27.7759991
+  - kind: 4
+    level: 5
+    price: 115
+    seconds: 11
+    hp: 460
+    armor: 8
+    height: 11
+    damage: 36.1088028
+  - kind: 5
+    level: 2
+    price: 48
+    seconds: 7
+    hp: 280
+    armor: 2
+    height: 10.5
+    damage: 55.5519981
+  - kind: 5
+    level: 3
+    price: 68
+    seconds: 8
+    hp: 350
+    armor: 4
+    height: 11
+    damage: 72.2176056
+  - kind: 5
+    level: 4
+    price: 115
+    seconds: 10
+    hp: 430
+    armor: 6
+    height: 11.5
+    damage: 91.6607971
+  - kind: 5
+    level: 5
+    price: 150
+    seconds: 12
+    hp: 520
+    armor: 8
+    height: 12
+    damage: 113.881607
+  - kind: 7
+    level: 2
+    price: 50
+    seconds: 7
+    hp: 300
+    armor: 3
+    height: 7
+    damage: 0
+  - kind: 7
+    level: 3
+    price: 80
+    seconds: 9
+    hp: 390
+    armor: 6
+    height: 8
+    damage: 0
+  research:
+  - price: 40
+    bonus: 20
+    seconds: 8
+  - price: 30
+    bonus: 80
+    seconds: 7
+  - price: 45
+    bonus: 8
+    seconds: 9
+  - price: 35
+    bonus: 30
+    seconds: 8
+  mineGoldPerMinute: 1e0000003200000050000000
+  worker:
+    price: 20
+    hp: 100
+    armor: 0
+    limit: 3
+    perTarget: 3
+    seconds: 5
+    speed: 3
+    repairRate: 10
+    repairRange: 1.5
+    height: 1.5
+    radius: 0.5
+  world:
+    claimRange: 7
+    elfSight: 18
+    buildingSight: 15
+    trollSight: 24
+    goldTransferSeconds: 30
+  trollProgress:
+    experienceThresholds: 0000000046000000c80000005e0100001a0200000703000026040000840500002e07000047090000
+    experiencePerHp: 1
+    experienceDamageCap: 6500
+    mana: 100
+    manaRegen: 4
+    merchantRange: 3
+    wallAbilityDamageFactor: 0.3
+    wallItemDamageFactor: 0.25
+    experienceLoss: 0.1
+    resaleFraction: 0.5
+    skills:
+    - ability: 0
+      rank: 1
+      mana: 30
+      cooldown: 6
+      damage: 80
+      radius: 2.7
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 0
+      rank: 2
+      mana: 39
+      cooldown: 5.5
+      damage: 125
+      radius: 2.9
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 0
+      rank: 3
+      mana: 48
+      cooldown: 5
+      damage: 180
+      radius: 3.1
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 1
+      rank: 1
+      mana: 38
+      cooldown: 10
+      damage: 45
+      radius: 3.5
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 1
+      rank: 2
+      mana: 48
+      cooldown: 9
+      damage: 75
+      radius: 4
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 1
+      rank: 3
+      mana: 58
+      cooldown: 8
+      damage: 105
+      radius: 4.5
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 0
+    - ability: 2
+      rank: 1
+      mana: 25
+      cooldown: 14
+      damage: 0
+      radius: 0
+      duration: 4
+      damagePercent: 20
+      speedPercent: 15
+      armor: 0
+    - ability: 2
+      rank: 2
+      mana: 32
+      cooldown: 13
+      damage: 0
+      radius: 0
+      duration: 5
+      damagePercent: 30
+      speedPercent: 22
+      armor: 0
+    - ability: 2
+      rank: 3
+      mana: 40
+      cooldown: 12
+      damage: 0
+      radius: 0
+      duration: 6
+      damagePercent: 40
+      speedPercent: 30
+      armor: 0
+    - ability: 3
+      rank: 1
+      mana: 0
+      cooldown: 0
+      damage: 0
+      radius: 0
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 7
+    - ability: 3
+      rank: 2
+      mana: 0
+      cooldown: 0
+      damage: 0
+      radius: 0
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 14
+    - ability: 3
+      rank: 3
+      mana: 0
+      cooldown: 0
+      damage: 0
+      radius: 0
+      duration: 0
+      damagePercent: 0
+      speedPercent: 0
+      armor: 22
+  shopItems:
+  - id: smith_iron_maul
+    title: 'Железный молот'
+    description: '+15 урона'
+    merchant: 0
+    price: 35
+    bonus:
+      hp: 0
+      hpRegen: 0
+      damage: 15
+      speed: 0
+      attackRate: 0
+      mana: 0
+      manaRegen: 0
+      armor: 0
+  - id: smith_guard
+    title: 'Костяной панцирь'
+    description: '+12 брони'
+    merchant: 0
+    price: 30
+    bonus:
+      hp: 0
+      hpRegen: 0
+      damage: 0
+      speed: 0
+      attackRate: 0
+      mana: 0
+      manaRegen: 0
+      armor: 12
+  - id: shaman_bark
+    title: 'Оберег коры'
+    description: '+150 HP и +1 HP/с'
+    merchant: 1
+    price: 35
+    bonus:
+      hp: 150
+      hpRegen: 1
+      damage: 0
+      speed: 0
+      attackRate: 0
+      mana: 0
+      manaRegen: 0
+      armor: 0
+  - id: shaman_totem
+    title: 'Тотем родника'
+    description: '+35 маны и +1 маны/с'
+    merchant: 1
+    price: 30
+    bonus:
+      hp: 0
+      hpRegen: 0
+      damage: 0
+      speed: 0
+      attackRate: 0
+      mana: 35
+      manaRegen: 1
+      armor: 0
+  - id: goblin_spurs
+    title: 'Пружинные шпоры'
+    description: '+0,6 м/с'
+    merchant: 2
+    price: 25
+    bonus:
+      hp: 0
+      hpRegen: 0
+      damage: 0
+      speed: 0.6
+      attackRate: 0
+      mana: 0
+      manaRegen: 0
+      armor: 0
+  - id: goblin_clock
+    title: 'Янтарный хронометр'
+    description: '+0,2 атаки/с'
+    merchant: 2
+    price: 45
+    bonus:
+      hp: 0
+      hpRegen: 0
+      damage: 0
+      speed: 0
+      attackRate: 0.2
+      mana: 0
+      manaRegen: 0
+      armor: 0
+  bots:
+    defendedRetreatBase: 0.49
+    dashSpeed: 13
+    dashSeconds: 0.3
+    dashCooldown: 9
+    profiles:
+    - decisionSeconds: 1.6
+      reactionSeconds: 1.2
+      retreatHealth: 0.22
+      resumeHealth: 0.62
+      economy: 0.7
+      defense: 0.72
+      upgrades: 0.65
+      abilities: 0.55
+      shopping: 0.65
+      mistakes: 0.24
+      teamwork: 0.35
+    - decisionSeconds: 0.9
+      reactionSeconds: 0.65
+      retreatHealth: 0.30
+      resumeHealth: 0.68
+      economy: 1
+      defense: 1
+      upgrades: 1
+      abilities: 0.85
+      shopping: 1
+      mistakes: 0.08
+      teamwork: 0.7
+    - decisionSeconds: 0.5
+      reactionSeconds: 0.3
+      retreatHealth: 0.36
+      resumeHealth: 0.75
+      economy: 1.25
+      defense: 1.3
+      upgrades: 1.3
+      abilities: 1
+      shopping: 1.25
+      mistakes: 0.02
+      teamwork: 1

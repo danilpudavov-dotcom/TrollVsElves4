@@ -1,0 +1,1 @@
+{"name":"VS01","references":["VS01.Core","Unity.InputSystem","UnityEngine.UI","Unity.RenderPipelines.Universal.Runtime"],"rootNamespace":"Vs01"}
