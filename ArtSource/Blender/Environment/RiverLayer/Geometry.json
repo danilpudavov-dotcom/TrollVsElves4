@@ -1,18 +1,18 @@
 {
   "bridge_elven_arch": [
-    11320,
-    6540,
+    11840,
+    6780,
     1932
   ],
   "bridge_elven_flat": [
-    11320,
-    6540,
+    11840,
+    6780,
     1932
   ],
   "shore_moss_stack": [
-    400,
-    192,
-    160
+    580,
+    300,
+    196
   ],
   "shore_shingle_fan": [
     400,
@@ -20,19 +20,19 @@
     160
   ],
   "shore_flat_ledges": [
-    400,
-    192,
-    160
+    580,
+    300,
+    196
   ],
   "shore_leaning_boulders": [
-    400,
-    192,
-    160
+    580,
+    300,
+    196
   ],
   "terrace_chalk_cluster": [
-    348,
-    148,
-    124
+    528,
+    256,
+    160
   ],
   "shore_cattails": [
     564,

@@ -215,16 +215,13 @@ namespace Vs01
             var indices=new List<int>();
             for(float z=map.Bounds.yMin-7;z<=map.Bounds.yMax+7;z+=.75f)
             {
-                float n=Mathf.PerlinNoise(z*.24f+28,side+20);
                 Vector2 span=BankSpan(z);
                 float edge=side<0 ? span.x : span.y;
-                float[] widths={-.14f,.22f+n*.19f,.49f+n*.40f,.84f+n*.68f};
-                Color32[] colors={new Color32(81,93,76,255),new Color32(107,103,84,255),
-                    new Color32(126,122,87,255),new Color32(112,146,78,255)};
                 for(int k=0;k<lanes;k++)
                 {
-                    positions.Add(new Vector3(edge+side*widths[k],.075f-k*.014f,z));
-                    tones.Add(Color32.Lerp(colors[k],new Color32(119,134,91,255),.17f+n*.23f));
+                    ShorelineVertex(edge, z, side, k, out Vector3 position, out Color32 tone);
+                    positions.Add(position);
+                    tones.Add(tone);
                 }
                 if(positions.Count<=lanes || ByCrossing(z,.55f) || ByCrossing(z-.75f,.55f)) continue;
                 int start=positions.Count-2*lanes;
@@ -242,6 +239,20 @@ namespace Vs01
             mesh.RecalculateNormals();
             Store(mesh);
             Draw(Node(name,parent),mesh,terrain,false);
+        }
+
+        private static void ShorelineVertex(float edge, float z, int side, int lane, out Vector3 position, out Color32 tone)
+        {
+            float shelf = Mathf.PerlinNoise(z * .19f + 28, side + 20);
+            float flecks = Mathf.PerlinNoise(z * 1.17f + 15, side + 45);
+            float width = .30f + .78f * shelf * shelf + .20f * flecks;
+            float[] offsets = { -.14f, width * .26f, width * .67f, width };
+            Color32[] colors = {
+                new Color32(77, 95, 62, 255), new Color32(114, 110, 67, 255),
+                new Color32(123, 140, 50, 255), new Color32(141, 161, 47, 255)
+            };
+            position = new Vector3(edge + side * offsets[lane], .075f - lane * .020f, z);
+            tone = Color32.Lerp(colors[lane], new Color32(103, 134, 54, 255), flecks * .32f);
         }
 
         private void BuildTerraces()

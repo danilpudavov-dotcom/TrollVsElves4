@@ -33,7 +33,8 @@ namespace Vs01
                 try
                 {
                     Configure(balance, variant);
-                    RunSieges(balance, variant, siege);
+                    RunSieges(balance, variant, siege, args.Contains("-balanceExtendedSiege"));
+                    if (args.Contains("-balanceOnlySieges")) continue;
                     var arena = new Arena(true);
                     var seeds = Enumerable.Range(0, count).Select(i => checked(first + i * stride));
                     if (inspect >= 0) seeds = seeds.Append(inspect).Distinct();
@@ -112,10 +113,12 @@ namespace Vs01
             }
         }
 
-        internal static void RunSieges(MatchBalance balance, string variant, TextWriter output)
+        internal static void RunSieges(MatchBalance balance, string variant, TextWriter output, bool extended = false)
         {
+            var loadouts = new[] { "basic", "early-crush", "mixed", "six-hammers" };
+            if (extended) loadouts = loadouts.Concat(new[] { "mixed-no-fury", "six-clocks", "two-clocks", "two-hammers" }).ToArray();
             foreach (int level in new[] { 1, 3, 5 })
-            foreach (var loadout in new[] { "basic", "early-crush", "mixed", "six-hammers" })
+            foreach (var loadout in loadouts)
             {
                 var match = new MatchSimulation(balance, new Arena());
                 match.Elf.Gold = 3000;
@@ -130,6 +133,7 @@ namespace Vs01
 
                 match.SwitchRole(Role.Elf);
                 var stance = new Vector2(1, -20);
+                bool useFury = loadout != "mixed-no-fury";
                 if (loadout != "basic")
                 {
                     bool early = loadout == "early-crush";
@@ -142,13 +146,20 @@ namespace Vs01
                     }
                     Require(match.SkillPoints == points);
                     var skills = early ? new[] { TrollAbility.Crush } : new[] { TrollAbility.Crush, TrollAbility.Quake, TrollAbility.Fury };
-                    foreach (var skill in skills)
+                    foreach (var skill in skills.Where(skill => useFury || skill != TrollAbility.Fury))
                         for (int rank = 0; rank < (early ? 1 : 3); rank++)
                             Require(match.Learn(Role.Troll, skill) == TrollOrder.Allowed);
 
                     match.Troll.Gold = 1000;
-                    var items = early ? Enumerable.Empty<int>() : loadout == "six-hammers" ? Enumerable.Repeat(0, 6)
-                        : new[] { 0, 0, 2, 3, 4, 5 };
+                    var items = loadout switch
+                    {
+                        "early-crush" => Enumerable.Empty<int>(),
+                        "six-hammers" => Enumerable.Repeat(0, 6),
+                        "six-clocks" => Enumerable.Repeat(5, 6),
+                        "two-hammers" => Enumerable.Repeat(0, 2),
+                        "two-clocks" => Enumerable.Repeat(5, 2),
+                        _ => new[] { 0, 0, 2, 3, 4, 5 }
+                    };
                     foreach (int index in items)
                     {
                         var item = balance.ItemAt(index);
@@ -169,7 +180,7 @@ namespace Vs01
                     if (loadout != "basic")
                     {
                         if (match.Cast(Role.Troll, TrollAbility.Crush, wall.Id) == TrollOrder.Allowed ||
-                            match.Cast(Role.Troll, TrollAbility.Fury) == TrollOrder.Allowed ||
+                            (useFury && match.Cast(Role.Troll, TrollAbility.Fury) == TrollOrder.Allowed) ||
                             match.Cast(Role.Troll, TrollAbility.Quake) == TrollOrder.Allowed)
                             casts++;
                     }
@@ -201,7 +212,39 @@ namespace Vs01
             var data = new SerializedObject(balance);
             bool standing = variant.StartsWith("stand", StringComparison.Ordinal);
             bool economy = standing || variant.StartsWith("guard", StringComparison.Ordinal);
-            if (economy || variant.StartsWith("fire", StringComparison.Ordinal))
+            if (variant == "resist")
+            {
+                data.FindProperty("buildings").GetArrayElementAtIndex((int)BuildingKind.Wall)
+                    .FindPropertyRelative("armor").intValue = 8;
+                var siege = data.FindProperty("trollProgress");
+                siege.FindPropertyRelative("wallAbilityDamageFactor").floatValue = .18f;
+                siege.FindPropertyRelative("wallItemDamageFactor").floatValue = .16f;
+            }
+            else if (variant is "speed45" or "speed525" or "hp900" or "damage42" or "wall380" or "steady" or "agile")
+            {
+                var hero = data.FindProperty("troll");
+                var skills = data.FindProperty("trollProgress");
+                if (variant is "speed45" or "speed525" or "steady" or "agile")
+                    hero.FindPropertyRelative("speed").floatValue = variant switch
+                    {
+                        "speed45" => 4.5f,
+                        "steady" => 4.75f,
+                        _ => 5.25f
+                    };
+                if (variant is "hp900" or "steady" or "agile")
+                    hero.FindPropertyRelative("hp").intValue = variant == "steady" ? 950 : 900;
+                if (variant is "damage42" or "steady" or "agile")
+                    hero.FindPropertyRelative("damage").floatValue = variant == "steady" ? 45 : 42;
+                if (variant is "wall380" or "steady" or "agile")
+                    data.FindProperty("buildings").GetArrayElementAtIndex((int)BuildingKind.Wall)
+                        .FindPropertyRelative("hp").intValue = 380;
+                if (variant is "steady" or "agile")
+                {
+                    skills.FindPropertyRelative("wallAbilityDamageFactor").floatValue = .22f;
+                    skills.FindPropertyRelative("wallItemDamageFactor").floatValue = .20f;
+                }
+            }
+            else if (economy || variant.StartsWith("fire", StringComparison.Ordinal))
             {
                 float percent = float.Parse(variant.Substring(economy ? 5 : 4), CultureInfo.InvariantCulture);
                 if (standing) data.FindProperty("bots").FindPropertyRelative("defendedRetreatBase").floatValue = .49f;

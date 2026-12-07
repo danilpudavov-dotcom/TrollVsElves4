@@ -1,0 +1,28 @@
+{
+  "dimensions_m": [
+    1.4665532118968791,
+    0.7484540394856991,
+    2.2
+  ],
+  "triangle_counts": {
+    "Elf_LOD0": 11499,
+    "Elf_LOD1": 6300,
+    "Elf_LOD2": 2849
+  },
+  "bones": 68,
+  "clips_sec": {
+    "Idle": 3.0,
+    "Walk": 0.9,
+    "Run": 0.65,
+    "Build": 1.2,
+    "Repair": 0.8,
+    "Dash": 0.4,
+    "Hit": 0.25,
+    "Death": 1.5,
+    "Respawn": 1.2,
+    "Victory": 2.5,
+    "Defeat": 2.5
+  },
+  "socket": "HammerGrip",
+  "hammer_input_faces": 1500
+}

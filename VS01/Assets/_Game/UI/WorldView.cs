@@ -112,8 +112,46 @@ namespace Vs01
         {
             var wallCell = map.Footprint(plot.WallCell, plot.WallRotated ? new Vector2Int(1, 3)
                 : new Vector2Int(3, 1), balance.CellSize);
-            var marker = Box($"Plot marker {plot.Id:D2}", wallCell, 2.67f, .15f, neutralPlot);
-            plotMarkers.Add(plot.Id, marker.GetComponent<MeshRenderer>());
+            string name = $"Plot marker {plot.Id:D2}";
+            if (!hasMapArt)
+            {
+                var legacy = Box(name, wallCell, 2.67f, .15f, neutralPlot);
+                plotMarkers.Add(plot.Id, legacy.GetComponent<MeshRenderer>());
+                return;
+            }
+
+            var vertices = new List<Vector3>(16);
+            var indices = new List<int>(24);
+            var side = new Vector2(-plot.ExitDirection.y, plot.ExitDirection.x);
+            foreach (float flank in new[] { -1f, 1f })
+            {
+                float x = flank * 2.79f;
+                AddStrip(x - .048f, x + .048f, -.61f, .61f);
+                AddStrip(Mathf.Min(x, x - flank * .39f), Mathf.Max(x, x - flank * .39f), -.65f, -.55f);
+            }
+            var marker = Anchor(name);
+            var mesh = new Mesh { name = name };
+            mesh.SetVertices(vertices);
+            mesh.SetTriangles(indices, 0);
+            mesh.RecalculateNormals();
+            marker.AddComponent<MeshFilter>().sharedMesh = mesh;
+            var renderer = marker.AddComponent<MeshRenderer>();
+            renderer.sharedMaterial = MaterialFor(neutralPlot);
+            renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            plotMarkers.Add(plot.Id, renderer);
+            worldMeshes.Add(mesh);
+
+            void AddStrip(float xMin, float xMax, float zMin, float zMax)
+            {
+                int first = vertices.Count;
+                vertices.Add(Point(xMin, zMin));
+                vertices.Add(Point(xMax, zMin));
+                vertices.Add(Point(xMax, zMax));
+                vertices.Add(Point(xMin, zMax));
+                indices.AddRange(new[] { first, first + 1, first + 2, first, first + 2, first + 3 });
+            }
+
+            Vector3 Point(float x, float z) => Surface(wallCell.center + side * x + plot.ExitDirection * z, .045f);
         }
 
         private void MakeRamp(BasePlot plot, Color color)

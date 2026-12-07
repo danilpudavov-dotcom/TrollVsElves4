@@ -1,0 +1,38 @@
+{
+  "TrollHut_LOD0": {
+    "triangles": 7249,
+    "vertices": 3589,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 6,
+    "dimensions_m": [
+      4.861,
+      4.421,
+      3.841
+    ],
+    "min_z_m": 0.0
+  },
+  "TrollHut_LOD1": {
+    "triangles": 3471,
+    "vertices": 1700,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 6,
+    "dimensions_m": [
+      4.861,
+      4.42,
+      3.848
+    ],
+    "min_z_m": 0.0
+  },
+  "TrollHut_LOD2": {
+    "triangles": 1480,
+    "vertices": 701,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 6,
+    "dimensions_m": [
+      4.886,
+      4.421,
+      3.829
+    ],
+    "min_z_m": 0.0
+  }
+}

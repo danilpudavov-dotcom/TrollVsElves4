@@ -1,0 +1,101 @@
+{
+  "Idle": {
+    "seconds": 3.0,
+    "source_frames": [
+      119.60000000000001,
+      209.76000000000002
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0344
+  },
+  "Walk": {
+    "seconds": 0.9,
+    "source_frames": [
+      0.0,
+      35.980000000000004
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.1034
+  },
+  "Run": {
+    "seconds": 0.6666666666666666,
+    "source_frames": [
+      0.0,
+      19.8
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.1124
+  },
+  "Build": {
+    "seconds": 1.2,
+    "source_frames": [
+      9.52,
+      95.2
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0225
+  },
+  "Repair": {
+    "seconds": 0.8,
+    "source_frames": [
+      0.0,
+      26.7
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0365
+  },
+  "Dash": {
+    "seconds": 0.4,
+    "source_frames": [
+      14.16,
+      44.84
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.1311
+  },
+  "Hit": {
+    "seconds": 0.26666666666666666,
+    "source_frames": [
+      3.875,
+      25.575000000000003
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.1114
+  },
+  "Death": {
+    "seconds": 1.5,
+    "source_frames": [
+      4.5,
+      77.4
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.1465
+  },
+  "Respawn": {
+    "seconds": 1.2,
+    "source_frames": [
+      0.0,
+      59.0
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0267
+  },
+  "Victory": {
+    "seconds": 2.5,
+    "source_frames": [
+      0.0,
+      54.4
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0836
+  },
+  "Defeat": {
+    "seconds": 2.5,
+    "source_frames": [
+      31.211248123168946,
+      105.30624366760253
+    ],
+    "bones": 67,
+    "largest_floor_correction_m": 0.0715
+  }
+}

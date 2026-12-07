@@ -1,0 +1,38 @@
+{
+  "ElfRuinWall_LOD0": {
+    "triangles": 5000,
+    "vertices": 4564,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.478,
+      0.807,
+      1.655
+    ],
+    "min_z_m": 0.0
+  },
+  "ElfRuinWall_LOD1": {
+    "triangles": 1899,
+    "vertices": 2154,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.434,
+      0.794,
+      1.666
+    ],
+    "min_z_m": 0.0
+  },
+  "ElfRuinWall_LOD2": {
+    "triangles": 650,
+    "vertices": 1060,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.417,
+      0.771,
+      1.639
+    ],
+    "min_z_m": 0.0
+  }
+}

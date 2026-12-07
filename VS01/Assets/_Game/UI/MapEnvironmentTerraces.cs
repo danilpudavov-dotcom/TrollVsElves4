@@ -92,7 +92,7 @@ namespace Vs01
                     float spread = RockOffsets[band] * (.67f + swell * .58f)
                         + (crest ? 0 : irregular * .35f);
                     float y = RockHeights[band] + (band == 0 || crest ? 0 : irregular * .26f);
-                    var point = p + normal * (Mathf.Max(0, spread) * clearance);
+                    var point = p + normal * (Mathf.Max(0, spread) * clearance * .64f);
                     float tone = Mathf.Clamp01(.26f + swell * .64f + irregular * .14f);
                     var rock = Blend(RGB(105, 97, 114), RGB(161, 143, 143), tone);
                     if (band is 1 or 4) rock = Blend(rock, RGB(107, 96, 114), .28f);
@@ -129,8 +129,8 @@ namespace Vs01
                 Vector2 p = start + direction * distance;
                 float yaw = Mathf.Atan2(-direction.y, direction.x) * Mathf.Rad2Deg;
                 if (Rand(0, 1) < .76f)
-                    Model("cliff_shelf", p + normal * Rand(1.10f, 1.64f), -.13f, yaw + Rand(-32, 32),
-                        new Vector3(Rand(.63f, 1.35f), Rand(.67f, 1.18f), Rand(.57f, .96f)));
+                    Model("cliff_shelf", p + normal * Rand(1.73f, 2.15f), -.13f, yaw + Rand(-32, 32),
+                        new Vector3(Rand(.63f, 1.15f), Rand(.35f, .61f), Rand(.46f, .84f)));
                 if (Rand(0, 1) < .63f)
                     TryScenery(Pick(StoneVariants), p + normal * Rand(2.0f, 2.72f) + direction * Rand(-1.2f, 1.2f),
                         -.045f, yaw + Rand(-46, 46), Rand(.59f, .92f));

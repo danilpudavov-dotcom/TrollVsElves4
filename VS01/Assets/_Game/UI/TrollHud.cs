@@ -112,12 +112,13 @@ namespace Vs01
             trollBar.gameObject.SetActive(show && match.Troll.Alive);
             trollTraining.gameObject.SetActive(show && match.Troll.Alive && !merchant.HasValue && trainingOpen);
             trollShop.gameObject.SetActive(show && merchant.HasValue && match.Troll.Alive);
+            Merchant highlighted = merchant ?? NearestCounter(match);
             for (int i = 0; i < merchantLabels.Length; i++)
             {
                 var label = merchantLabels[i];
-                match.Map.TryMerchant((Merchant)i, out var point);
-                var screen = camera.WorldToScreenPoint(MatchView.ToWorld(point, i == 1 ? 3.8f : 2.2f));
-                bool visible = show && screen.z > 0 && screen.x > 0 && screen.x < Screen.width &&
+                var point = MatchView.MarketCounter(match.Map, (Merchant)i, match.Map.FullMap ? 4.18f : 2.8f);
+                var screen = camera.WorldToScreenPoint(point);
+                bool visible = show && highlighted == (Merchant)i && screen.z > 0 && screen.x > 0 && screen.x < Screen.width &&
                     screen.y > 0 && screen.y < Screen.height;
                 label.transform.parent.gameObject.SetActive(visible);
                 if (visible && RectTransformUtility.ScreenPointToLocalPointInRectangle(canvas, screen, null, out var local))
@@ -215,6 +216,24 @@ namespace Vs01
                 : "Выберите предмет в инвентаре", canSell);
         }
 
+        private static Merchant NearestCounter(MatchSimulation match)
+        {
+            Merchant nearest = Merchant.Smith;
+            float closest = float.PositiveInfinity;
+            for (int i = (int)Merchant.Smith; i <= (int)Merchant.Artifacts; i++)
+            {
+                var section = (Merchant)i;
+                match.Map.TryMerchant(section, out var point);
+                float distance = (point - match.Troll.Position).sqrMagnitude;
+                if (distance < closest)
+                {
+                    nearest = section;
+                    closest = distance;
+                }
+            }
+            return nearest;
+        }
+
         private static void FillMeter(RectTransform meter, double fraction) =>
             meter.sizeDelta = new Vector2(224 * Mathf.Clamp01((float)fraction), meter.sizeDelta.y);
 
@@ -236,9 +255,9 @@ namespace Vs01
 
         internal static string MerchantName(Merchant merchant) => merchant switch
         {
-            Merchant.Smith => "Дворф-кузнец",
-            Merchant.Shaman => "Тролль-шаман",
-            _ => "Гоблин с артефактами"
+            Merchant.Smith => "Кузница",
+            Merchant.Shaman => "Зелья и тотемы",
+            _ => "Артефакты"
         };
 
         internal static string TrollReason(TrollOrder verdict) => verdict switch

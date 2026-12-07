@@ -1,0 +1,38 @@
+{
+  "Arch_LOD0": {
+    "triangles": 6800,
+    "vertices": 6567,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.82,
+      1.884,
+      4.062
+    ],
+    "min_z_m": -0.008
+  },
+  "Arch_LOD1": {
+    "triangles": 2620,
+    "vertices": 3244,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.798,
+      1.882,
+      4.071
+    ],
+    "min_z_m": -0.023
+  },
+  "Arch_LOD2": {
+    "triangles": 900,
+    "vertices": 1747,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.758,
+      1.817,
+      4.059
+    ],
+    "min_z_m": -0.023
+  }
+}

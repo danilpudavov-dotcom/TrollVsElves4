@@ -116,7 +116,7 @@ def hut(g):
 
     panels=(12,10,8)[q]
     slices=(4,3,2)[q]
-    tones=("red","leather","sack","leather","oak","red","leather","oak","leather","red","sack","leather")
+    tones=("red","red","redlight","red","shadecloth","red","redlight","red","shadecloth","red","redlight","red")
     for index in range(panels):
         a0=(index-.5)*math.tau/panels
         a1=(index+.5)*math.tau/panels

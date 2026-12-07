@@ -10,6 +10,7 @@ namespace Vs01
         private readonly Arena map;
         private readonly MapEnvironmentKit kit;
         private readonly Dictionary<string, MapEnvironmentKit.Model> models;
+        private readonly Dictionary<string, MapEnvironmentKit.Model> referenceModels = new();
         private readonly System.Random random = new System.Random(71271);
         private readonly Action<Mesh> recordMesh;
         private Transform group;
@@ -24,6 +25,13 @@ namespace Vs01
             this.kit = kit;
             this.recordMesh = recordMesh;
             models = kit.Index();
+            foreach (var model in kit.referenceModels)
+            {
+                if (models.ContainsKey(model.id))
+                    referenceModels.Add(model.id, model);
+                else
+                    models.Add(model.id, model);
+            }
             ruinClearings = FindRuinClearings();
             Root = Node("VS04 · Environment", parent);
         }
@@ -38,6 +46,9 @@ namespace Vs01
             environment.BuildRuinsAndRocks();
             environment.BuildLandmarks();
             environment.BuildValleyRim();
+            environment.BuildTurfVerge();
+            environment.BuildBotanicalLayer();
+            environment.BuildStoneDressing();
             return environment;
         }
 
@@ -67,7 +78,9 @@ namespace Vs01
 
         private Transform Model(string id, Vector2 p, float y, float yaw, Vector3 scale)
         {
-            var model = models[id];
+            var placement = models[id];
+            var model = referenceModels.TryGetValue(id, out var replacement) ? replacement : placement;
+            bool forestModel = id.StartsWith("oak_", StringComparison.Ordinal) || id.StartsWith("pine_", StringComparison.Ordinal);
             var instance = Node(id, group);
             instance.localPosition = Position(p, y);
             instance.localRotation = Quaternion.Euler(0, yaw, 0);
@@ -79,11 +92,16 @@ namespace Vs01
                 var filter = part.gameObject.AddComponent<MeshFilter>();
                 filter.sharedMesh = model.levels[i];
                 var renderer = part.gameObject.AddComponent<MeshRenderer>();
-                renderer.sharedMaterial = kit.atlas;
+                if (model.materials != null && model.materials.Length > 0)
+                    renderer.sharedMaterials = model.materials;
+                else
+                    renderer.sharedMaterial = kit.atlas;
                 renderer.lightProbeUsage = LightProbeUsage.Off;
                 if (filter.sharedMesh.bounds.size.y * scale.y < .45f)
                     renderer.shadowCastingMode = ShadowCastingMode.Off;
-                float height = i == levels.Length - 1 ? 0 : i == 0 ? .10f : .042f;
+                float height = i == levels.Length - 1 ? 0 : i == 0
+                    ? (forestModel ? .24f : .10f)
+                    : (forestModel ? .11f : .042f);
                 levels[i] = new LOD(height, new Renderer[] { renderer });
             }
             if (levels.Length > 1)
@@ -92,7 +110,7 @@ namespace Vs01
                 lodGroup.SetLODs(levels);
                 lodGroup.RecalculateBounds();
             }
-            if (BlocksCentralCrossing(id, p, yaw, scale, model.levels[0].bounds))
+            if (BlocksCentralCrossing(id, p, yaw, scale, placement.levels[0].bounds))
                 instance.gameObject.SetActive(false);
             AddFireEffect(id, instance);
             ModelInstances++;
@@ -175,8 +193,8 @@ namespace Vs01
             float large = Mathf.PerlinNoise(p.x * .017f + 13, p.y * .017f + 18);
             float fine = Mathf.PerlinNoise(p.x * .11f + 17, p.y * .11f + 8);
             return raised
-                ? Blend(RGB(104, 134, 65), RGB(161, 181, 87), large * .76f + fine * .24f)
-                : Blend(RGB(74, 109, 61), RGB(144, 163, 76), large * .78f + fine * .22f);
+                ? Blend(RGB(115, 145, 42), RGB(163, 181, 66), large * .76f + fine * .24f)
+                : Blend(RGB(91, 123, 43), RGB(149, 171, 53), large * .78f + fine * .22f);
         }
 
         private static void Grid(Surface surface, Rect bounds, float y, float step, Func<Vector2, Color32> color)
@@ -293,11 +311,13 @@ namespace Vs01
             Group("03 · Ten elven terraces");
             var plateau = new Surface();
             var escarpments = new Surface();
+            var masonry = new Surface();
             foreach (var plot in map.Plots)
             {
                 foreach (var part in plot.Platforms())
                     Grid(plateau, part, Arena.PlateauHeight, 1.65f, p => TerraceGrass(plot, p));
                 AddTerraceRim(plot, escarpments);
+                AddTerraceCourses(plot, masonry);
                 DecorateTerraceCutout(plot);
                 BuildApproach(plot);
                 var normal = P(-plot.ExitDirection.y, plot.ExitDirection.x);
@@ -311,6 +331,7 @@ namespace Vs01
             }
             Draw("Grassy building platforms", plateau, kit.terrain);
             Draw("Continuous stone escarpments", escarpments, kit.terrain);
+            Draw("Elven terrace masonry", masonry, kit.terrain);
         }
 
         private float RoadDistance(Vector2 position)
@@ -397,17 +418,18 @@ namespace Vs01
             Vector2 troll = map.TrollSpawn;
             Vector2 start = map.ElfSafeZone.center;
             Model("troll_hut", map.CampHut.center, 0, 0, 1f);
-            Model("shared_market", troll + P(0, -6.75f), 0, 180f, 1f);
+            Model("shared_market", map.ShopCenter, 0, 0, 1f);
             Model("campfire", troll + P(-3.2f, .18f), 0, 0, 1.06f);
             Model("firewood", map.CampHut.center + P(-4.52f, -2.86f), 0, 19, .9f);
-            Model("old_road", troll + P(0, -4.08f), -.025f, 90, new Vector3(.97f, .58f, 2.75f));
+            Model("old_road", map.ShopCenter + P(0, -2.65f), -.025f, 90, new Vector3(.91f, .58f, 2.42f));
             for (int s = -1; s <= 1; s += 2)
             {
                 Model("banner_troll", troll + P(s * 9.0f, -4.3f), 0, 11 * s);
                 Model("brazier", troll + P(s * 8.96f, -2.25f), 0, 34 * s);
-                Model("crate", troll + P(s * 7.30f, -6.02f), 0, 21 * s);
-                Model("barrel", troll + P(s * 7.98f, -6.64f), 0, 35 * s, .92f);
-                Model("sack", troll + P(s * 8.53f, -6.23f), 0, 0, .92f);
+                var store = map.ShopCenter + P(s * 6.85f, .98f + .38f * s);
+                Model("crate", store + P(s * .88f, .42f), 0, 21 * s);
+                Model("barrel", store, 0, 35 * s, .92f);
+                if (s < 0) Model("sack", store + P(.36f, -.55f), 0, 19, .82f);
                 Model("torch", troll + P(s * 4.51f, 2.15f), 0, 25 * s, .88f);
                 Model("lantern_wood", start + P(s * 10.19f, -4.9f), 0, 16 * s);
                 Model("banner_elf", start + P(s * 7.54f, 6.65f), 0, -23 * s, 1.07f);
@@ -425,6 +447,15 @@ namespace Vs01
                 p = troll + Vector2.Scale(offset, P(11.65f, 7.48f));
                 if (map.PermanentSpace(p, 1) && RoadDistance(p) > 2.7f && (p.x < 3 || p.y > 4))
                     Model(i % 3 == 0 ? "talus" : "grass", p, 0, i * 24, Rand(.88f, 1.24f));
+            }
+            if (models.ContainsKey("elf_start_stone"))
+            {
+                Model("elf_start_stone", start + P(0, 8.6f), 0, 12, 1.12f);
+                for (int side = -1; side <= 1; side += 2)
+                {
+                    TryScenery("camp_fence", start + P(side * 10.1f, 4.8f), 0, 78 * side, 1);
+                    TryScenery("camp_pot", start + P(side * 9.6f, -5.8f), 0, 24 * side, .86f);
+                }
             }
         }
 

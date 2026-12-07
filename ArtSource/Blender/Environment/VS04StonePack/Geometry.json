@@ -1,0 +1,434 @@
+{
+  "ForestBoulder_LOD0": {
+    "triangles": 2100,
+    "vertices": 1052,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.382,
+      2.238,
+      1.542
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestBoulder_LOD1": {
+    "triangles": 780,
+    "vertices": 392,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.384,
+      2.233,
+      1.538
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestBoulder_LOD2": {
+    "triangles": 260,
+    "vertices": 132,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.384,
+      2.249,
+      1.54
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestRidge_LOD0": {
+    "triangles": 1550,
+    "vertices": 777,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.598,
+      1.698,
+      1.461
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestRidge_LOD1": {
+    "triangles": 590,
+    "vertices": 297,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.589,
+      1.701,
+      1.464
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestRidge_LOD2": {
+    "triangles": 190,
+    "vertices": 97,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.589,
+      1.706,
+      1.461
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestFragments_LOD0": {
+    "triangles": 970,
+    "vertices": 491,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.947,
+      0.737,
+      0.402
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestFragments_LOD1": {
+    "triangles": 360,
+    "vertices": 186,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.951,
+      0.732,
+      0.401
+    ],
+    "min_z_m": 0.0
+  },
+  "ForestFragments_LOD2": {
+    "triangles": 110,
+    "vertices": 61,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.94,
+      0.754,
+      0.404
+    ],
+    "min_z_m": 0.0
+  },
+  "Wedge_LOD0": {
+    "triangles": 1898,
+    "vertices": 951,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.352,
+      1.864,
+      1.809
+    ],
+    "min_z_m": 0.0
+  },
+  "Wedge_LOD1": {
+    "triangles": 690,
+    "vertices": 347,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.349,
+      1.861,
+      1.803
+    ],
+    "min_z_m": 0.0
+  },
+  "Wedge_LOD2": {
+    "triangles": 214,
+    "vertices": 109,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.348,
+      1.86,
+      1.818
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeSheared_LOD0": {
+    "triangles": 1550,
+    "vertices": 777,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.095,
+      1.881,
+      1.069
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeSheared_LOD1": {
+    "triangles": 570,
+    "vertices": 287,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.098,
+      1.881,
+      1.07
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeSheared_LOD2": {
+    "triangles": 180,
+    "vertices": 92,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.102,
+      1.899,
+      1.066
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeChips_LOD0": {
+    "triangles": 900,
+    "vertices": 456,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.099,
+      0.721,
+      0.4
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeChips_LOD1": {
+    "triangles": 314,
+    "vertices": 163,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.103,
+      0.723,
+      0.399
+    ],
+    "min_z_m": 0.0
+  },
+  "WedgeChips_LOD2": {
+    "triangles": 104,
+    "vertices": 58,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.103,
+      0.709,
+      0.4
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSlab_LOD0": {
+    "triangles": 1650,
+    "vertices": 827,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.862,
+      1.531,
+      0.799
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSlab_LOD1": {
+    "triangles": 620,
+    "vertices": 312,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.861,
+      1.53,
+      0.797
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSlab_LOD2": {
+    "triangles": 190,
+    "vertices": 97,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.852,
+      1.528,
+      0.797
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSteps_LOD0": {
+    "triangles": 1600,
+    "vertices": 802,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.832,
+      2.318,
+      1.159
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSteps_LOD1": {
+    "triangles": 590,
+    "vertices": 297,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.837,
+      2.328,
+      1.165
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverSteps_LOD2": {
+    "triangles": 184,
+    "vertices": 94,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.828,
+      2.303,
+      1.158
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverShingle_LOD0": {
+    "triangles": 890,
+    "vertices": 451,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.553,
+      0.805,
+      0.351
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverShingle_LOD1": {
+    "triangles": 324,
+    "vertices": 168,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.547,
+      0.815,
+      0.349
+    ],
+    "min_z_m": 0.0
+  },
+  "RiverShingle_LOD2": {
+    "triangles": 104,
+    "vertices": 58,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.569,
+      0.794,
+      0.366
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateCrag_LOD0": {
+    "triangles": 2350,
+    "vertices": 1177,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.421,
+      1.56,
+      2.583
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateCrag_LOD1": {
+    "triangles": 850,
+    "vertices": 427,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.432,
+      1.553,
+      2.577
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateCrag_LOD2": {
+    "triangles": 274,
+    "vertices": 139,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.443,
+      1.561,
+      2.576
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateTipped_LOD0": {
+    "triangles": 1700,
+    "vertices": 852,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.9,
+      1.792,
+      1.101
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateTipped_LOD1": {
+    "triangles": 630,
+    "vertices": 317,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.894,
+      1.799,
+      1.104
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateTipped_LOD2": {
+    "triangles": 194,
+    "vertices": 99,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.921,
+      1.789,
+      1.106
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateBroken_LOD0": {
+    "triangles": 2100,
+    "vertices": 1052,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.318,
+      2.112,
+      2.23
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateBroken_LOD1": {
+    "triangles": 760,
+    "vertices": 382,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.331,
+      2.102,
+      2.226
+    ],
+    "min_z_m": 0.0
+  },
+  "SlateBroken_LOD2": {
+    "triangles": 250,
+    "vertices": 127,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.336,
+      2.123,
+      2.227
+    ],
+    "min_z_m": 0.0
+  }
+}

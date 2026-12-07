@@ -11,15 +11,19 @@ namespace Vs01
         {
             public string id;
             public Mesh[] levels;
+            public Material[] materials;
         }
 
         public Material atlas;
         public Material ground;
         public Material terrain;
+        public Material turfVerge;
         public Material water;
         public Material flame;
         public Mesh flameCard;
+        public GameObject northRuinStyleSample;
         public Model[] models = Array.Empty<Model>();
+        public Model[] referenceModels = Array.Empty<Model>();
 
         internal bool HasRefinedEnvironment => ground != null &&
             Array.Exists(models, model => model.id == "cliff_shelf") &&

@@ -38,6 +38,8 @@ namespace Vs01
         internal Vector2 MoveOrder, DashDirection;
         internal double DashUntil, DashReady;
         internal int RepairOrder;
+        public bool IsDashing(double time) => Alive && time < DashUntil;
+        public int RepairTarget => RepairOrder;
         internal void LoseGoldFraction(decimal fraction) => gold *= 1 - fraction;
         public double RespawnAt { get; internal set; }
         public double SlowedUntil { get; internal set; }

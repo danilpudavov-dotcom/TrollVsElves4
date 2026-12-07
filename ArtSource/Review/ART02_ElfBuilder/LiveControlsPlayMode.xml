@@ -1,0 +1,1092 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="25" result="Passed" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:47Z" duration="44,2175481">
+  <test-suite type="TestSuite" id="1042" name="Troll vs Elves 4 - VS01" fullname="Troll vs Elves 4 - VS01" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:47Z" duration="44.217548" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1082" name="VS01.PlayMode.dll" fullname="D:/Troll vs Elf/Temp/VS04StyleVerify/Library/ScriptAssemblies/VS01.PlayMode.dll" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:47Z" duration="44.209998" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29672" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1083" name="Vs01" fullname="Vs01" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:47Z" duration="44.209327" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestFixture" id="1046" name="ElfBuilderTests" fullname="Vs01.ElfBuilderTests" classname="Vs01.ElfBuilderTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:07Z" duration="4.902810" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1047" name="GameMapPlaysIdleRunAndDashThroughMatchControls" fullname="Vs01.ElfBuilderTests.GameMapPlaysIdleRunAndDashThroughMatchControls" methodname="GameMapPlaysIdleRunAndDashThroughMatchControls" classname="Vs01.ElfBuilderTests" runstate="Runnable" seed="1855204071" result="Passed" start-time="2026-12-07 18:13:02Z" end-time="2026-12-07 18:13:06Z" duration="3.729782" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1048" name="LiveElfUsesSeparateHammerAndPreservesAuthoredWorkingPoses" fullname="Vs01.ElfBuilderTests.LiveElfUsesSeparateHammerAndPreservesAuthoredWorkingPoses" methodname="LiveElfUsesSeparateHammerAndPreservesAuthoredWorkingPoses" classname="Vs01.ElfBuilderTests" runstate="Runnable" seed="925027747" result="Passed" start-time="2026-12-07 18:13:06Z" end-time="2026-12-07 18:13:07Z" duration="1.158409" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1049" name="LocalMatchTests" fullname="Vs01.LocalMatchTests" classname="Vs01.LocalMatchTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 18:13:07Z" end-time="2026-12-07 18:13:32Z" duration="25.002990" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1050" name="A01_A03_TestArenaLoadsAndRoleSwitchClearsHeldKeyboard" fullname="Vs01.LocalMatchTests.A01_A03_TestArenaLoadsAndRoleSwitchClearsHeldKeyboard" methodname="A01_A03_TestArenaLoadsAndRoleSwitchClearsHeldKeyboard" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="680367693" result="Passed" start-time="2026-12-07 18:13:07Z" end-time="2026-12-07 18:13:08Z" duration="0.922723" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1051" name="A03_A04_TouchBuildsUsesJoystickAndHoldsRepair_MouseSelectsAndRoleSwitchCancelsPreview" fullname="Vs01.LocalMatchTests.A03_A04_TouchBuildsUsesJoystickAndHoldsRepair_MouseSelectsAndRoleSwitchCancelsPreview" methodname="A03_A04_TouchBuildsUsesJoystickAndHoldsRepair_MouseSelectsAndRoleSwitchCancelsPreview" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1422597553" result="Passed" start-time="2026-12-07 18:13:08Z" end-time="2026-12-07 18:13:09Z" duration="0.781069" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1060" name="AudioMenuCanExitAndMatchHasNoContinuousBed" fullname="Vs01.LocalMatchTests.AudioMenuCanExitAndMatchHasNoContinuousBed" methodname="AudioMenuCanExitAndMatchHasNoContinuousBed" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="658045590" result="Passed" start-time="2026-12-07 18:13:09Z" end-time="2026-12-07 18:13:10Z" duration="1.028518" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1062" name="NearWallsAndTowersFadeOnlyWhenBlockingTheCamera" fullname="Vs01.LocalMatchTests.NearWallsAndTowersFadeOnlyWhenBlockingTheCamera" methodname="NearWallsAndTowersFadeOnlyWhenBlockingTheCamera" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1324717204" result="Passed" start-time="2026-12-07 18:13:10Z" end-time="2026-12-07 18:13:12Z" duration="1.467067" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1058" name="Release05_ElfCompletesPvECycle" fullname="Vs01.LocalMatchTests.Release05_ElfCompletesPvECycle" methodname="Release05_ElfCompletesPvECycle" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1737113005" result="Passed" start-time="2026-12-07 18:13:12Z" end-time="2026-12-07 18:13:17Z" duration="5.075073" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+RELEASE-05 Elf seed 9643: ElfSurvived at 1200,00s
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1057" name="Release05_TrollCompletesPvECycle" fullname="Vs01.LocalMatchTests.Release05_TrollCompletesPvECycle" methodname="Release05_TrollCompletesPvECycle" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1685646911" result="Passed" start-time="2026-12-07 18:13:17Z" end-time="2026-12-07 18:13:22Z" duration="4.961657" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+RELEASE-05 Troll seed 9017: ElfSurvived at 1200,00s
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1052" name="VS02_BasePanelControlsUpgradesWorkshopAndAcademy" fullname="Vs01.LocalMatchTests.VS02_BasePanelControlsUpgradesWorkshopAndAcademy" methodname="VS02_BasePanelControlsUpgradesWorkshopAndAcademy" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="265919559" result="Passed" start-time="2026-12-07 18:13:22Z" end-time="2026-12-07 18:13:22Z" duration="0.137184" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1053" name="VS03_TrollLearnsCastsAndTradesUsingTheHud" fullname="Vs01.LocalMatchTests.VS03_TrollLearnsCastsAndTradesUsingTheHud" methodname="VS03_TrollLearnsCastsAndTradesUsingTheHud" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="152021876" result="Passed" start-time="2026-12-07 18:13:22Z" end-time="2026-12-07 18:13:22Z" duration="0.391252" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1054" name="VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" fullname="Vs01.LocalMatchTests.VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" methodname="VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="386648522" result="Passed" start-time="2026-12-07 18:13:22Z" end-time="2026-12-07 18:13:23Z" duration="1.216776" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+]]></output>
+          </test-case>
+          <test-case id="1055" name="VS05_ModeMenuHandsOffControlWithoutRestartingTheMatch" fullname="Vs01.LocalMatchTests.VS05_ModeMenuHandsOffControlWithoutRestartingTheMatch" methodname="VS05_ModeMenuHandsOffControlWithoutRestartingTheMatch" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1500868152" result="Passed" start-time="2026-12-07 18:13:23Z" end-time="2026-12-07 18:13:26Z" duration="2.560057" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+]]></output>
+          </test-case>
+          <test-case id="1056" name="VS06_BootstrapLobbyBothRolesResultsAndReplay" fullname="Vs01.LocalMatchTests.VS06_BootstrapLobbyBothRolesResultsAndReplay" methodname="VS06_BootstrapLobbyBothRolesResultsAndReplay" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="2063115679" result="Passed" start-time="2026-12-07 18:13:26Z" end-time="2026-12-07 18:13:31Z" duration="5.075477" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1061" name="VS06_CaptureLandscapeProfilesWhenRequested" fullname="Vs01.LocalMatchTests.VS06_CaptureLandscapeProfilesWhenRequested" methodname="VS06_CaptureLandscapeProfilesWhenRequested" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="1505986648" result="Passed" start-time="2026-12-07 18:13:31Z" end-time="2026-12-07 18:13:31Z" duration="0.002097" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1059" name="VS06_TutorialEntryRestartSkipAndSettingPersistence" fullname="Vs01.LocalMatchTests.VS06_TutorialEntryRestartSkipAndSettingPersistence" methodname="VS06_TutorialEntryRestartSkipAndSettingPersistence" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="376514550" result="Passed" start-time="2026-12-07 18:13:31Z" end-time="2026-12-07 18:13:32Z" duration="1.377739" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1063" name="NorthRuinStyleSampleTests" fullname="Vs01.NorthRuinStyleSampleTests" classname="Vs01.NorthRuinStyleSampleTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:32Z" end-time="2026-12-07 18:13:34Z" duration="1.386207" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1064" name="NorthBridgeSamplePreservesPassagesAndRendersInGameMap" fullname="Vs01.NorthRuinStyleSampleTests.NorthBridgeSamplePreservesPassagesAndRendersInGameMap" methodname="NorthBridgeSamplePreservesPassagesAndRendersInGameMap" classname="Vs01.NorthRuinStyleSampleTests" runstate="Runnable" seed="1118577698" result="Passed" start-time="2026-12-07 18:13:32Z" end-time="2026-12-07 18:13:34Z" duration="1.380664" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1065" name="OakGroveTests" fullname="Vs01.OakGroveTests" classname="Vs01.OakGroveTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:34Z" end-time="2026-12-07 18:13:36Z" duration="2.187635" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1066" name="GameMapReplacesTwentyTreesAndSwitchesAllThreeLODs" fullname="Vs01.OakGroveTests.GameMapReplacesTwentyTreesAndSwitchesAllThreeLODs" methodname="GameMapReplacesTwentyTreesAndSwitchesAllThreeLODs" classname="Vs01.OakGroveTests" runstate="Runnable" seed="706419541" result="Passed" start-time="2026-12-07 18:13:34Z" end-time="2026-12-07 18:13:36Z" duration="2.185070" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+ART-ENV-01 camera size 12, bias 2, LOD 0, differences 0,758802,1505581
+ART-ENV-01 camera size 34, bias 2, LOD 1, differences 65277,0,152749
+ART-ENV-01 camera size 72, bias 2, LOD 2, differences 34308,31178,0
+ART-ENV-01 camera size 12, bias 1, LOD 0, differences 0,758792,1505588
+ART-ENV-01 camera size 17, bias 1, LOD 1, differences 341488,0,648060
+ART-ENV-01 camera size 72, bias 1, LOD 2, differences 34308,31178,0
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1067" name="RiverAndTerraceArtTests" fullname="Vs01.RiverAndTerraceArtTests" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 18:13:36Z" end-time="2026-12-07 18:13:39Z" duration="3.174506" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1069" name="RiverUsesTheNewCrossingAndAnimatesInGameMap" fullname="Vs01.RiverAndTerraceArtTests.RiverUsesTheNewCrossingAndAnimatesInGameMap" methodname="RiverUsesTheNewCrossingAndAnimatesInGameMap" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" seed="1633666524" result="Passed" start-time="2026-12-07 18:13:36Z" end-time="2026-12-07 18:13:38Z" duration="2.012390" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+]]></output>
+          </test-case>
+          <test-case id="1068" name="TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" fullname="Vs01.RiverAndTerraceArtTests.TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" methodname="TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" seed="1024168567" result="Passed" start-time="2026-12-07 18:13:38Z" end-time="2026-12-07 18:13:39Z" duration="1.158841" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Visual' and 'Elf_Default').
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1080" name="ValleyRefitTests" fullname="Vs01.ValleyRefitTests" classname="Vs01.ValleyRefitTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:39Z" end-time="2026-12-07 18:13:41Z" duration="1.885737" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1081" name="LiveGameMapUsesRefitAcrossTheValley" fullname="Vs01.ValleyRefitTests.LiveGameMapUsesRefitAcrossTheValley" methodname="LiveGameMapUsesRefitAcrossTheValley" classname="Vs01.ValleyRefitTests" runstate="Runnable" seed="275924416" result="Passed" start-time="2026-12-07 18:13:39Z" end-time="2026-12-07 18:13:41Z" duration="1.884271" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Valley refit: 892 generated and 227 hand-placed trees, 10 plots and 3 crossings.
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1070" name="VS04ForestTerraceTests" fullname="Vs01.VS04ForestTerraceTests" classname="Vs01.VS04ForestTerraceTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:41Z" end-time="2026-12-07 18:13:42Z" duration="1.204102" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1071" name="LiveGameUsesNewForestAndPreservesTerraceFootprints" fullname="Vs01.VS04ForestTerraceTests.LiveGameUsesNewForestAndPreservesTerraceFootprints" methodname="LiveGameUsesNewForestAndPreservesTerraceFootprints" classname="Vs01.VS04ForestTerraceTests" runstate="Runnable" seed="932075546" result="Passed" start-time="2026-12-07 18:13:41Z" end-time="2026-12-07 18:13:42Z" duration="1.201109" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+VS04 forest and terraces: 892 runtime trees, 227 hand-placed trees, 49170 masonry triangles.
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1072" name="VS04ReferencePackTests" fullname="Vs01.VS04ReferencePackTests" classname="Vs01.VS04ReferencePackTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:42Z" end-time="2026-12-07 18:13:43Z" duration="1.154034" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1073" name="ReferencePackUsesOriginalMapPlacement" fullname="Vs01.VS04ReferencePackTests.ReferencePackUsesOriginalMapPlacement" methodname="ReferencePackUsesOriginalMapPlacement" classname="Vs01.VS04ReferencePackTests" runstate="Runnable" seed="2099449811" result="Passed" start-time="2026-12-07 18:13:42Z" end-time="2026-12-07 18:13:43Z" duration="1.151753" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+VS04 reference pack · ruin_pillar: 3 visible instances
+VS04 reference pack · rock_rounded_moss: 17 visible instances
+VS04 reference pack · ruin_wall: 3 visible instances
+VS04 reference pack · bush: 122 visible instances
+VS04 reference pack · ruin_arch: 3 visible instances
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1074" name="VS04ShopAndPlantsTests" fullname="Vs01.VS04ShopAndPlantsTests" classname="Vs01.VS04ShopAndPlantsTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:43Z" end-time="2026-12-07 18:13:44Z" duration="1.117999" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1075" name="OneShopHasThreeUsableSectionsAndSixBotanicalModels" fullname="Vs01.VS04ShopAndPlantsTests.OneShopHasThreeUsableSectionsAndSixBotanicalModels" methodname="OneShopHasThreeUsableSectionsAndSixBotanicalModels" classname="Vs01.VS04ShopAndPlantsTests" runstate="Runnable" seed="1358700185" result="Passed" start-time="2026-12-07 18:13:43Z" end-time="2026-12-07 18:13:44Z" duration="1.116066" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+VS04 shop and plants: three stalls and 373 plants.
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1076" name="VS04StoneCapture" fullname="Vs01.VS04StoneCapture" classname="Vs01.VS04StoneCapture" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:44Z" end-time="2026-12-07 18:13:46Z" duration="1.110901" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1077" name="StonesUseVisualMeshesAndKeepCrossingsOpen" fullname="Vs01.VS04StoneCapture.StonesUseVisualMeshesAndKeepCrossingsOpen" methodname="StonesUseVisualMeshesAndKeepCrossingsOpen" classname="Vs01.VS04StoneCapture" runstate="Runnable" seed="1606279268" result="Passed" start-time="2026-12-07 18:13:44Z" end-time="2026-12-07 18:13:46Z" duration="1.107037" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+VS04 stone pack: 12 silhouettes, 217 instances.
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1078" name="VS04TurfCapture" fullname="Vs01.VS04TurfCapture" classname="Vs01.VS04TurfCapture" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-07 18:13:46Z" end-time="2026-12-07 18:13:47Z" duration="1.079938" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1079" name="CaptureGameMapFromTheSameThreeCameras" fullname="Vs01.VS04TurfCapture.CaptureGameMapFromTheSameThreeCameras" methodname="CaptureGameMapFromTheSameThreeCameras" classname="Vs01.VS04TurfCapture" runstate="Runnable" seed="689095587" result="Passed" start-time="2026-12-07 18:13:46Z" end-time="2026-12-07 18:13:47Z" duration="1.078101" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD0' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD1' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+Renderer 'Elf_LOD2' is registered with more than one LODGroup ('Elf_Default' and 'ElfVisual(Clone)').
+VS04 turf: 85 visual chunks and 127426 triangles.
+Saving results to: C:/Users/denis/AppData/LocalLow/Unity Technologies/Troll vs Elves 4 - VS01\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

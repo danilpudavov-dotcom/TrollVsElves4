@@ -39,10 +39,12 @@ def bridge(g, arch):
             tall = 1.22 if i in (0,len(posts)-1) else 1.06
             z=deck(x)
             g.block((x,side*4.61,z+tall*.48),(.34,.32,tall),"oak",.065)
-            g.block((x,side*4.61,z+tall),(.46,.43,.17),"oaklight",.059)
+            g.block((x,side*4.61,z+tall),(.51,.48,.20),"oaklight",.074)
             if q<2:
                 g.block((x,side*4.61,z+.25),(.385,.38,.16),"iron",.034)
                 g.bulb((x,side*4.82,z+.25),(.067,.041,.067),"gold",7,4,.09)
+                if i in (0,len(posts)-1):
+                    g.block((x,side*4.61,z+tall-.29),(.407,.395,.12),"rope",.028)
             if q==0 and i in (1,len(posts)-2):
                 for k in range(3):
                     g.block((x,side*4.61,z+.70+k*.053),(.38,.366,.036),"rope",.017,simple=True)
@@ -64,8 +66,10 @@ def bridge(g, arch):
                 g.bulb((x,side*4.16,z+.084),(.042,.046,.023),"iron",6,3,.12)
             if i%2==0:
                 y=rng.uniform(-2.2,2.2)
-                g.branch([(x-.04,y-.47,z+.086),(x+.014,y-.07,z+.087),(x-.035,y+.64,z+.085)],
-                         [.008,.024,.004],"oakdark",4,False)
+                for shift in (-.11,.07):
+                    g.branch([(x+shift-.04,y-.47,z+.086),(x+shift+.014,y-.07,z+.087),
+                              (x+shift-.035,y+.64,z+.085)],
+                             [.006,.017,.004],"oakdark",4,False)
     for end in (-1,1):
         g.block((end*6.88,0,.225),(.25,9.27,.20),"oakdark",.056)
 
@@ -87,6 +91,11 @@ BANKS = {
 def bank(g,name):
     for i,(x,y,z,sx,sy,sz,tone) in enumerate(BANKS[name]):
         g.rock((x,y,z),(sx,sy,sz),tone, 9 if i==0 else 7, .27-i*.49)
+        if tone=="moss":
+            for j in range((5, 3, 1)[g.detail]):
+                a=j*2.39
+                p=(x+sx*.62*math.cos(a),y+sy*.57*math.sin(a),z+sz*.84)
+                g.bulb(p,(sx*.48,sy*.40,.12),"grasslight" if j%3==0 else "moss",6,4,.24,True,a)
     if g.detail==0:
         for i in range(4):
             x=.85 + .15*i

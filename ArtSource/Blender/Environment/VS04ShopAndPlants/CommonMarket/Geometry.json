@@ -1,0 +1,38 @@
+{
+  "CommonMarket_LOD0": {
+    "triangles": 7799,
+    "vertices": 7287,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      11.385,
+      3.919,
+      4.123
+    ],
+    "min_z_m": 0.0
+  },
+  "CommonMarket_LOD1": {
+    "triangles": 3800,
+    "vertices": 4156,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      11.408,
+      3.901,
+      4.169
+    ],
+    "min_z_m": 0.0
+  },
+  "CommonMarket_LOD2": {
+    "triangles": 1500,
+    "vertices": 2142,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      11.462,
+      3.886,
+      4.427
+    ],
+    "min_z_m": 0.0
+  }
+}

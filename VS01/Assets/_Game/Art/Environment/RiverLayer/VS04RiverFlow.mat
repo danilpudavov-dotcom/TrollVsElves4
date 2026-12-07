@@ -25,10 +25,11 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _FlowSpeed: 0.64
+    - _ChannelWidth: 8
+    - _FlowSpeed: 0.45
     - _Water: 1
     m_Colors:
-    - _DeepColor: {r: 0.07499998, g: 0.37999994, b: 0.47999996, a: 1}
-    - _ShallowColor: {r: 0.27999997, g: 0.63, b: 0.53, a: 1}
+    - _DeepColor: {r: 0.045, g: 0.43, b: 0.47, a: 1}
+    - _ShallowColor: {r: 0.26, g: 0.64, b: 0.54, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

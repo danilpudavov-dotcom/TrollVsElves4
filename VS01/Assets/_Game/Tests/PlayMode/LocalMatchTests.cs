@@ -243,8 +243,8 @@ namespace Vs01
             match.Advance(distance / match.TrollAttributes.speed + .01);
             match.Move(Role.Troll, Vector2.zero);
             yield return null;
-            var npc = Find("Тролль-шаман").transform.position + Vector3.up * 1.4f;
-            yield return TouchTap(Camera.main.WorldToScreenPoint(npc));
+            var counter = Find("Зелья и тотемы").transform.position + Vector3.up * 1.4f;
+            yield return TouchTap(Camera.main.WorldToScreenPoint(counter));
             Assert.That(Find("Общий рынок"), Is.Not.Null);
             Assert.That(match.CheckPurchase(Role.Troll, Merchant.Shaman, "shaman_totem"), Is.EqualTo(TrollOrder.Allowed));
             yield return TouchTap(ControlPrefixCenter("Общий рынок", "Тотем родника"));

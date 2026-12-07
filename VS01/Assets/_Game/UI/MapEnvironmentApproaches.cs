@@ -35,8 +35,8 @@ namespace Vs01
                     float y = Mathf.Max(.014f, ApproachHeight(d) + .020f - fringe * (.10f + .27f * travel));
                     float grain = Mathf.PerlinNoise(p.x * .57f + 24, p.y * .57f + 12);
                     float treadWidth = Mathf.Lerp(1.45f, 2.0f, travel) + grain * .42f;
-                    float tread = (1 - Mathf.SmoothStep(0, 1, (Mathf.Abs(across - curl) - .60f) / treadWidth)) * (.67f + .19f * grain);
-                    var earth = Blend(RGB(147, 113, 73), RGB(194, 154, 97), grain);
+                    float tread = (1 - Mathf.SmoothStep(0, 1, (Mathf.Abs(across - curl) - .90f) / treadWidth)) * (.91f + .09f * grain);
+                    var earth = Blend(RGB(179, 126, 62), RGB(211, 159, 87), grain);
                     var grass = Grass(p, travel < .50f);
                     var rock = Blend(RGB(121, 106, 105), RGB(165, 146, 112), grain);
                     grass = Blend(grass, rock, fringe * Mathf.Sin(travel * Mathf.PI) * .48f);

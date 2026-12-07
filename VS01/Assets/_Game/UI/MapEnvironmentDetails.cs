@@ -90,6 +90,15 @@ namespace Vs01
                 Vector2 point = ruinClearings[i];
                 float yaw = 23 + index * 71;
                 if (!TryScenery(RuinVariants[index % RuinVariants.Length], point, .008f, yaw, 1)) continue;
+                if (kit.northRuinStyleSample != null && Vector2.Distance(point, P(32, 69)) < 9f)
+                {
+                    Transform original = group.GetChild(group.childCount - 1);
+                    var originalRenderers = original.GetComponentsInChildren<MeshRenderer>();
+                    var sample = UnityEngine.Object.Instantiate(kit.northRuinStyleSample, original, false);
+                    sample.name = "North crossing · Broken elven arch";
+                    sample.transform.rotation = Quaternion.Euler(0, 62, 0);
+                    foreach (var renderer in originalRenderers) renderer.enabled = false;
+                }
                 NewRuinsPlaced++;
                 TryScenery("old_road", point - P(.3f, .8f), -.012f, yaw, 1.65f);
                 for (int j = 0; j < 5; j++)

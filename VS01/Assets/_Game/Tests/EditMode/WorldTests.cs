@@ -67,6 +67,29 @@ namespace Vs01
             }
         }
 
+        [TestCase(Role.Elf)]
+        [TestCase(Role.Troll)]
+        public void BothBanksCanBeReachedThroughEveryBridge(Role role)
+        {
+            if (role == Role.Troll)
+                Assert.That(match.SwitchRole(Role.Elf), Is.True);
+            var hero = role == Role.Elf ? match.Elf : match.Troll;
+            foreach (Rect bridge in map.Bridges)
+            {
+                foreach (float direction in new[] { 1f, -1f })
+                {
+                    float start = direction > 0 ? bridge.xMin - 1 : bridge.xMax + 1;
+                    float finish = direction > 0 ? bridge.xMax + .5f : bridge.xMin - .5f;
+                    hero.Position = new Vector2(start, bridge.center.y);
+                    Assert.That(match.Move(role, Vector2.right * direction), Is.True);
+                    for (int step = 0; step < 60 && direction * (hero.Position.x - finish) < 0; step++)
+                        match.Advance(.1);
+                    Assert.That(direction * (hero.Position.x - finish), Is.GreaterThanOrEqualTo(0),
+                        $"{role} crossing at Z={bridge.center.y}, direction={direction}");
+                }
+            }
+        }
+
         [Test]
         public void FiveIndependentOwnersCanClaimOnceAndSerializeContestedClaims()
         {

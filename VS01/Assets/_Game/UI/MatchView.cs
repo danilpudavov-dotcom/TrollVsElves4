@@ -14,6 +14,7 @@ namespace Vs01
         private readonly Dictionary<Color, Material> palette = new Dictionary<Color, Material>();
         private readonly List<int> removed = new List<int>();
         private readonly Dictionary<int, GameObject> elfViews = new Dictionary<int, GameObject>();
+        private readonly Dictionary<int, ElfAppearance> elfAppearances = new Dictionary<int, ElfAppearance>();
         private readonly GameObject troll, preview, selection;
         private readonly Material previewMaterial, opaqueMaterial;
         private Transform trollAppearance;
@@ -43,10 +44,12 @@ namespace Vs01
             sun.transform.rotation = Quaternion.Euler(48, -32, 0);
             var light = sun.AddComponent<Light>();
             light.type = LightType.Directional;
-            light.intensity = 1.55f;
             light.shadows = LightShadows.Soft;
+            light.intensity = 1.55f;
             RenderSettings.ambientMode = AmbientMode.Flat;
             RenderSettings.ambientLight = new Color(.49f, .55f, .62f);
+            if (map.FullMap)
+                VS04Daylight.Apply(light);
 
             Box("Arena ground", map.Bounds, -.8f, .8f, new Color(.24f, .35f, .29f));
             if (map.FullMap) MakeWorld();
@@ -92,8 +95,18 @@ namespace Vs01
                     avatar = MakeHero(Role.Elf, member.Id, new Color(.30f, .80f, .53f));
                     if (member.Number > 1) avatar.name = $"Elf {member.Number}";
                     elfViews.Add(member.Id, avatar);
+                    var appearance = avatar.GetComponentInChildren<ElfAppearance>(true);
+                    if (appearance != null)
+                    {
+                        appearance.SetPlayerColor(member.Number);
+                        elfAppearances.Add(member.Id, appearance);
+                    }
                 }
-                SyncHero(avatar, member.Hero, match.IsHeroVisible(match.ActiveRole, member.Hero));
+                bool visible = match.IsHeroVisible(match.ActiveRole, member.Hero);
+                if (elfAppearances.TryGetValue(member.Id, out var elf))
+                    SyncElf(avatar, elf, member.Hero, match, visible);
+                else
+                    SyncHero(avatar, member.Hero, visible);
             }
             SyncHero(troll, match.Troll, match.IsHeroVisible(match.ActiveRole, match.Troll));
             SyncTrollAppearance(match.Troll, match.Elapsed);
@@ -166,25 +179,45 @@ namespace Vs01
 
         private void MakeMarket(Arena map)
         {
+            var market = Anchor("Торговый ряд");
+            var center = map.ShopCenter;
             if (!hasMapArt)
-                Box("Рынок тролля", new Rect(map.TrollSpawn + new Vector2(-8.5f, -6), new Vector2(17, 7)), 0, .065f, new Color(.49f, .34f, .24f));
-            var colors = new[] { new Color(.70f, .53f, .36f), new Color(.37f, .64f, .49f), new Color(.62f, .52f, .80f) };
-            for (int index = 0; index < colors.Length; index++)
+            {
+                var canopy = new Rect(center - new Vector2(8.7f, 1.2f), new Vector2(17.4f, 2.4f));
+                Box("Общий навес", canopy, 2.35f, .32f, new Color(.61f, .32f, .23f))
+                    .transform.SetParent(market.transform, true);
+                for (int i = 0; i <= 3; i++)
+                {
+                    var post = new Rect(center + new Vector2(-8.6f + i * 5.63f, -.84f), new Vector2(.27f, .27f));
+                    Box("Опора навеса", post, 0, 2.4f, new Color(.41f, .27f, .16f))
+                        .transform.SetParent(market.transform, true);
+                }
+            }
+            for (int index = (int)Merchant.Smith; index <= (int)Merchant.Artifacts; index++)
             {
                 var merchant = (Merchant)index;
-                map.TryMerchant(merchant, out var position);
-                var npc = Anchor(MatchHud.MerchantName(merchant));
-                npc.transform.position = ToWorld(position, 0);
-                var visual = Primitive("Visual", PrimitiveType.Capsule);
-                visual.transform.SetParent(npc.transform, false);
-                float height = merchant == Merchant.Shaman ? 3.2f : 1.65f;
-                visual.transform.localPosition = Vector3.up * (height / 2);
-                visual.transform.localScale = new Vector3(1.3f, height / 2, 1.3f);
-                visual.GetComponent<MeshRenderer>().sharedMaterial = MaterialFor(colors[index]);
-                var pick = PickSurface(npc.transform, -10 - index).AddComponent<BoxCollider>();
-                pick.size = new Vector3(1.3f, height, 1.3f);
-                pick.center = visual.transform.localPosition;
+                var section = Anchor(MatchHud.MerchantName(merchant));
+                section.transform.SetParent(market.transform, false);
+                section.transform.position = MarketCounter(map, merchant, 0);
+                float height = hasMapArt ? 3.8f : 2.6f;
+                var pick = PickSurface(section.transform, -10 - index).AddComponent<BoxCollider>();
+                pick.size = new Vector3(hasMapArt ? 3.72f : 5.5f, height, hasMapArt ? 3.75f : 2.4f);
+                pick.center = new Vector3(0, height / 2, map.FullMap ? 1.02f : -1.02f);
+                if (!hasMapArt)
+                {
+                    var position = new Vector2(section.transform.position.x, center.y);
+                    var counter = new Rect(position - new Vector2(2.7f, .78f), new Vector2(5.4f, 1.56f));
+                    Box("Прилавок", counter, 0, 1.15f, new Color(.48f, .31f, .20f))
+                        .transform.SetParent(section.transform, true);
+                }
             }
+        }
+
+        internal static Vector3 MarketCounter(Arena map, Merchant section, float height)
+        {
+            map.TryMerchant(section, out var point);
+            point.y = map.ShopCenter.y + (map.FullMap ? -1.48f : .91f);
+            return ToWorld(point, height);
         }
 
         private void SyncWorkers(MatchSimulation match)
@@ -282,15 +315,25 @@ namespace Vs01
                     return anchor;
                 }
             }
-            var visual = Primitive("Visual", PrimitiveType.Capsule);
-            visual.transform.SetParent(anchor.transform, false);
-            visual.transform.localPosition = Vector3.up * (definition.height / 2);
-            visual.transform.localScale = new Vector3(2 * definition.radius, definition.height / 2, 2 * definition.radius);
-            visual.GetComponent<MeshRenderer>().sharedMaterial = MaterialFor(color);
+            Vector3 center = Vector3.up * (definition.height / 2);
+            var elfPrefab = role == Role.Elf ? Resources.Load<GameObject>("Characters/Elf/ElfVisual") : null;
+            if (elfPrefab != null)
+            {
+                var appearance = Object.Instantiate(elfPrefab, anchor.transform, false);
+                appearance.name = "Visual";
+            }
+            else
+            {
+                var visual = Primitive("Visual", PrimitiveType.Capsule);
+                visual.transform.SetParent(anchor.transform, false);
+                visual.transform.localPosition = center;
+                visual.transform.localScale = new Vector3(2 * definition.radius, definition.height / 2, 2 * definition.radius);
+                visual.GetComponent<MeshRenderer>().sharedMaterial = MaterialFor(color);
+            }
             if (role == Role.Elf)
             {
                 var collider = PickSurface(anchor.transform, id).AddComponent<CapsuleCollider>();
-                collider.center = visual.transform.localPosition;
+                collider.center = center;
                 collider.height = definition.height;
                 collider.radius = definition.radius;
             }
@@ -333,6 +376,25 @@ namespace Vs01
         {
             visual.SetActive(visible);
             visual.transform.position = Surface(hero.Position);
+        }
+
+        private void SyncElf(GameObject anchor, ElfAppearance appearance, HeroState hero, MatchSimulation match, bool visible)
+        {
+            BuildingState work = match.FindBuilding(hero.RepairTarget);
+            bool repairing = work != null;
+            if (!repairing && hero.Alive)
+            {
+                foreach (var building in match.Buildings)
+                {
+                    if (building.OwnerId != hero.Id || building.Ruin || building.Complete(match.Elapsed) ||
+                        Arena.Distance(hero.Position, building.Area) > 1.3f) continue;
+                    work = building;
+                    break;
+                }
+            }
+            var target = work == null ? (Vector2?)null : work.Area.center;
+            anchor.transform.position = Surface(hero.Position);
+            appearance.Present(anchor, hero, match.Elapsed, match.Result, visible, target, repairing);
         }
 
         private void SyncTrollAppearance(HeroState hero, double elapsed)

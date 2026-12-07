@@ -169,7 +169,7 @@ namespace Vs01
 
             instructions.text = isElf
                 ? "WASD / стрелки · нажмите на здание, чтобы выбрать его для ремонта"
-                : "Стрелки / джойстик · Q/W/E · торговцы у лагеря";
+                : "Стрелки / джойстик · Q/W/E · лавка у лагеря";
             var target = match.FindBuilding(selected);
             var worker = match.FindWorker(selected);
             DrawDevelopment(match, target, worker, playing && isElf, kind.HasValue);

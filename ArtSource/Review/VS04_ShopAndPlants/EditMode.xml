@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="26" result="Passed" total="26" passed="26" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="1,4640947">
+  <test-suite type="TestSuite" id="1000" name="Troll vs Elves 4 - VS01" fullname="Troll vs Elves 4 - VS01" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="1.464095" total="26" passed="26" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1099" name="VS01.EditMode.dll" fullname="D:/Troll vs Elf/TrollVsElves4/VS01/Library/ScriptAssemblies/VS01.EditMode.dll" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="1.449466" total="26" passed="26" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="10384" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1100" name="Vs01" fullname="Vs01" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="1.447797" total="26" passed="26" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestFixture" id="1067" name="TrollDevelopmentTests" fullname="Vs01.TrollDevelopmentTests" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.198847" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1075" name="CrushChecksTargetAndManaWhileQuakeUsesSharedDamageForEachNearbyEnemy" fullname="Vs01.TrollDevelopmentTests.CrushChecksTargetAndManaWhileQuakeUsesSharedDamageForEachNearbyEnemy" methodname="CrushChecksTargetAndManaWhileQuakeUsesSharedDamageForEachNearbyEnemy" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="1606219188" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.061429" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1079" name="DeathLosesOnlyLevelProgressAndRespawnsWithEquipmentAndHalfResources" fullname="Vs01.TrollDevelopmentTests.DeathLosesOnlyLevelProgressAndRespawnsWithEquipmentAndHalfResources" methodname="DeathLosesOnlyLevelProgressAndRespawnsWithEquipmentAndHalfResources" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="175612008" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.009437" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1069" name="FullyDestroyedWallCreditsExactGoldAndHelpersGiveNoRewards" fullname="Vs01.TrollDevelopmentTests.FullyDestroyedWallCreditsExactGoldAndHelpersGiveNoRewards" methodname="FullyDestroyedWallCreditsExactGoldAndHelpersGiveNoRewards" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="885654292" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.014883" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1076" name="FuryExpiresAndSlowsUseStrongestActiveMagnitude" fullname="Vs01.TrollDevelopmentTests.FuryExpiresAndSlowsUseStrongestActiveMagnitude" methodname="FuryExpiresAndSlowsUseStrongestActiveMagnitude" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="523945801" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.018616" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1068" name="GoldAndExperienceUseActualDamageAndKeepIndependentCapsAcrossRebuild" fullname="Vs01.TrollDevelopmentTests.GoldAndExperienceUseActualDamageAndKeepIndependentCapsAcrossRebuild" methodname="GoldAndExperienceUseActualDamageAndKeepIndependentCapsAcrossRebuild" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="1989886031" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.008014" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-suite type="ParameterizedMethod" id="1074" name="LevelCapAwardsNinePointsAndEachSkillCapsAtThree" fullname="Vs01.TrollDevelopmentTests.LevelCapAwardsNinePointsAndEachSkillCapsAtThree" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.043806" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1070" name="LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Crush)" fullname="Vs01.TrollDevelopmentTests.LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Crush)" methodname="LevelCapAwardsNinePointsAndEachSkillCapsAtThree" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="1782562436" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.007116" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1071" name="LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Quake)" fullname="Vs01.TrollDevelopmentTests.LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Quake)" methodname="LevelCapAwardsNinePointsAndEachSkillCapsAtThree" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="787953976" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.018836" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Fury)" fullname="Vs01.TrollDevelopmentTests.LevelCapAwardsNinePointsAndEachSkillCapsAtThree(Fury)" methodname="LevelCapAwardsNinePointsAndEachSkillCapsAtThree" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="210417333" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.005635" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1073" name="LevelCapAwardsNinePointsAndEachSkillCapsAtThree(ThickSkin)" fullname="Vs01.TrollDevelopmentTests.LevelCapAwardsNinePointsAndEachSkillCapsAtThree(ThickSkin)" methodname="LevelCapAwardsNinePointsAndEachSkillCapsAtThree" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="2017675063" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.008393" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-case id="1077" name="ManaCannotBeSpentBelowZero" fullname="Vs01.TrollDevelopmentTests.ManaCannotBeSpentBelowZero" methodname="ManaCannotBeSpentBelowZero" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="1315316862" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.017686" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1078" name="ShopRejectsInvalidTradesAndStacksSixItemsBeforeRemovingSoldBonuses" fullname="Vs01.TrollDevelopmentTests.ShopRejectsInvalidTradesAndStacksSixItemsBeforeRemovingSoldBonuses" methodname="ShopRejectsInvalidTradesAndStacksSixItemsBeforeRemovingSoldBonuses" classname="Vs01.TrollDevelopmentTests" runstate="Runnable" seed="1826182703" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.006084" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1080" name="TutorialMissionTests" fullname="Vs01.TutorialMissionTests" classname="Vs01.TutorialMissionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.062812" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1082" name="ElfTutorialUsesTheNormalConstructionUpgradeRepairAndDefenseCommands" fullname="Vs01.TutorialMissionTests.ElfTutorialUsesTheNormalConstructionUpgradeRepairAndDefenseCommands" methodname="ElfTutorialUsesTheNormalConstructionUpgradeRepairAndDefenseCommands" classname="Vs01.TutorialMissionTests" runstate="Runnable" seed="2072511045" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.048280" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1081" name="TrollTutorialUsesDamageProgressShopAndSiege" fullname="Vs01.TutorialMissionTests.TrollTutorialUsesDamageProgressShopAndSiege" methodname="TrollTutorialUsesDamageProgressShopAndSiege" classname="Vs01.TutorialMissionTests" runstate="Runnable" seed="967357944" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.013128" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1083" name="WorldTests" fullname="Vs01.WorldTests" classname="Vs01.WorldTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="1.183475" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1092" name="ActiveWallBlocksMovementThenFreesItAndCannotBeRebuiltUnderTroll" fullname="Vs01.WorldTests.ActiveWallBlocksMovementThenFreesItAndCannotBeRebuiltUnderTroll" methodname="ActiveWallBlocksMovementThenFreesItAndCannotBeRebuiltUnderTroll" classname="Vs01.WorldTests" runstate="Runnable" seed="1980332432" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.003356" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1089" name="BasesKeepIndependentEconomyResearchAndWorkersAndPermitOnlyAlliedManualRepair" fullname="Vs01.WorldTests.BasesKeepIndependentEconomyResearchAndWorkersAndPermitOnlyAlliedManualRepair" methodname="BasesKeepIndependentEconomyResearchAndWorkersAndPermitOnlyAlliedManualRepair" classname="Vs01.WorldTests" runstate="Runnable" seed="156484427" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.017297" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-suite type="ParameterizedMethod" id="1087" name="BothBanksCanBeReachedThroughEveryBridge" fullname="Vs01.WorldTests.BothBanksCanBeReachedThroughEveryBridge" classname="Vs01.WorldTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.015391" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1085" name="BothBanksCanBeReachedThroughEveryBridge(Elf)" fullname="Vs01.WorldTests.BothBanksCanBeReachedThroughEveryBridge(Elf)" methodname="BothBanksCanBeReachedThroughEveryBridge" classname="Vs01.WorldTests" runstate="Runnable" seed="339829755" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.007473" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1086" name="BothBanksCanBeReachedThroughEveryBridge(Troll)" fullname="Vs01.WorldTests.BothBanksCanBeReachedThroughEveryBridge(Troll)" methodname="BothBanksCanBeReachedThroughEveryBridge" classname="Vs01.WorldTests" runstate="Runnable" seed="1039121505" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.006652" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-case id="1098" name="DestructionOfAllFiveHallsIsRequiredForAnEarlyTrollVictory" fullname="Vs01.WorldTests.DestructionOfAllFiveHallsIsRequiredForAnEarlyTrollVictory" methodname="DestructionOfAllFiveHallsIsRequiredForAnEarlyTrollVictory" classname="Vs01.WorldTests" runstate="Runnable" seed="634030812" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.003068" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1094" name="ElfRespawnsAtOwnedBaseOrSafeStartWithoutStoppingTheBase" fullname="Vs01.WorldTests.ElfRespawnsAtOwnedBaseOrSafeStartWithoutStoppingTheBase" methodname="ElfRespawnsAtOwnedBaseOrSafeStartWithoutStoppingTheBase" classname="Vs01.WorldTests" runstate="Runnable" seed="555404167" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.005427" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1088" name="FiveIndependentOwnersCanClaimOnceAndSerializeContestedClaims" fullname="Vs01.WorldTests.FiveIndependentOwnersCanClaimOnceAndSerializeContestedClaims" methodname="FiveIndependentOwnersCanClaimOnceAndSerializeContestedClaims" classname="Vs01.WorldTests" runstate="Runnable" seed="1181096112" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.004659" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1090" name="GoldTransferIsAtomicAndDuplicateSequencesRemainRejectedAfterCooldown" fullname="Vs01.WorldTests.GoldTransferIsAtomicAndDuplicateSequencesRemainRejectedAfterCooldown" methodname="GoldTransferIsAtomicAndDuplicateSequencesRemainRejectedAfterCooldown" classname="Vs01.WorldTests" runstate="Runnable" seed="2080855661" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.007055" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1093" name="HallProtectionStartsAtClaimAndEliminationLeavesRuinsAndSpectatesOnlyLiveAllies" fullname="Vs01.WorldTests.HallProtectionStartsAtClaimAndEliminationLeavesRuinsAndSpectatesOnlyLiveAllies" methodname="HallProtectionStartsAtClaimAndEliminationLeavesRuinsAndSpectatesOnlyLiveAllies" classname="Vs01.WorldTests" runstate="Runnable" seed="632297214" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.005502" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1091" name="SharedVisibilityLosesTrollImmediatelyAndHidesUnknownOwnership" fullname="Vs01.WorldTests.SharedVisibilityLosesTrollImmediatelyAndHidesUnknownOwnership" methodname="SharedVisibilityLosesTrollImmediatelyAndHidesUnknownOwnership" classname="Vs01.WorldTests" runstate="Runnable" seed="914965776" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:10Z" duration="0.001620" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1084" name="TenUniqueAsymmetricPlotsFitTheFullSetAndCanBeReachedFromCamp" fullname="Vs01.WorldTests.TenUniqueAsymmetricPlotsFitTheFullSetAndCanBeReachedFromCamp" methodname="TenUniqueAsymmetricPlotsFitTheFullSetAndCanBeReachedFromCamp" classname="Vs01.WorldTests" runstate="Runnable" seed="119235076" result="Passed" start-time="2026-12-07 16:25:10Z" end-time="2026-12-07 16:25:11Z" duration="0.924824" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-suite type="ParameterizedMethod" id="1097" name="TimeLimitUsesAnActualSurvivingBase" fullname="Vs01.WorldTests.TimeLimitUsesAnActualSurvivingBase" classname="Vs01.WorldTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 16:25:11Z" end-time="2026-12-07 16:25:11Z" duration="0.191544" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1095" name="TimeLimitUsesAnActualSurvivingBase(True,ElfSurvived)" fullname="Vs01.WorldTests.TimeLimitUsesAnActualSurvivingBase(True,ElfSurvived)" methodname="TimeLimitUsesAnActualSurvivingBase" classname="Vs01.WorldTests" runstate="Runnable" seed="901333174" result="Passed" start-time="2026-12-07 16:25:11Z" end-time="2026-12-07 16:25:11Z" duration="0.095398" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1096" name="TimeLimitUsesAnActualSurvivingBase(False,TrollAtTimeout)" fullname="Vs01.WorldTests.TimeLimitUsesAnActualSurvivingBase(False,TrollAtTimeout)" methodname="TimeLimitUsesAnActualSurvivingBase" classname="Vs01.WorldTests" runstate="Runnable" seed="626663982" result="Passed" start-time="2026-12-07 16:25:11Z" end-time="2026-12-07 16:25:11Z" duration="0.095000" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/denis/AppData/LocalLow/Unity Technologies/Troll vs Elves 4 - VS01\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

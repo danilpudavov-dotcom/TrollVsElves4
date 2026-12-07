@@ -1,0 +1,38 @@
+{
+  "Bush_LOD0": {
+    "triangles": 2400,
+    "vertices": 3582,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.743,
+      1.151,
+      1.086
+    ],
+    "min_z_m": 0.0
+  },
+  "Bush_LOD1": {
+    "triangles": 900,
+    "vertices": 2202,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.726,
+      1.14,
+      1.086
+    ],
+    "min_z_m": 0.0
+  },
+  "Bush_LOD2": {
+    "triangles": 320,
+    "vertices": 1656,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      1.659,
+      1.129,
+      1.086
+    ],
+    "min_z_m": 0.0
+  }
+}

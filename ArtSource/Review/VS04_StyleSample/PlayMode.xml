@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:47Z" duration="5,734138">
+  <test-suite type="TestSuite" id="1029" name="Troll vs Elves 4 - VS01" fullname="Troll vs Elves 4 - VS01" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:47Z" duration="5.734138" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1056" name="VS01.PlayMode.dll" fullname="D:/Troll vs Elf/TrollVsElves4/VS01/Library/ScriptAssemblies/VS01.PlayMode.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:47Z" duration="5.726377" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="13608" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1057" name="Vs01" fullname="Vs01" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:47Z" duration="5.725377" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestFixture" id="1033" name="LocalMatchTests" fullname="Vs01.LocalMatchTests" classname="Vs01.LocalMatchTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:43Z" duration="1.549327" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1038" name="VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" fullname="Vs01.LocalMatchTests.VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" methodname="VS04_GameMapClaimsPlotsCyclesPlayersAndFiltersVisibleObjects" classname="Vs01.LocalMatchTests" runstate="Runnable" seed="290458816" result="Passed" start-time="2026-12-04 20:41:41Z" end-time="2026-12-04 20:41:43Z" duration="1.532763" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1047" name="NorthRuinStyleSampleTests" fullname="Vs01.NorthRuinStyleSampleTests" classname="Vs01.NorthRuinStyleSampleTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-04 20:41:43Z" end-time="2026-12-04 20:41:44Z" duration="1.604657" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1048" name="NorthBridgeSamplePreservesPassagesAndRendersInGameMap" fullname="Vs01.NorthRuinStyleSampleTests.NorthBridgeSamplePreservesPassagesAndRendersInGameMap" methodname="NorthBridgeSamplePreservesPassagesAndRendersInGameMap" classname="Vs01.NorthRuinStyleSampleTests" runstate="Runnable" seed="1490119817" result="Passed" start-time="2026-12-04 20:41:43Z" end-time="2026-12-04 20:41:44Z" duration="1.602975" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1051" name="RiverAndTerraceArtTests" fullname="Vs01.RiverAndTerraceArtTests" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-04 20:41:44Z" end-time="2026-12-04 20:41:47Z" duration="2.568798" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1053" name="RiverUsesTheNewCrossingAndAnimatesInGameMap" fullname="Vs01.RiverAndTerraceArtTests.RiverUsesTheNewCrossingAndAnimatesInGameMap" methodname="RiverUsesTheNewCrossingAndAnimatesInGameMap" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" seed="261321953" result="Passed" start-time="2026-12-04 20:41:44Z" end-time="2026-12-04 20:41:46Z" duration="1.733152" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+          </test-case>
+          <test-case id="1052" name="TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" fullname="Vs01.RiverAndTerraceArtTests.TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" methodname="TerraceClearsTheVisibleFootprintAndRestoresItAfterDemolition" classname="Vs01.RiverAndTerraceArtTests" runstate="Runnable" seed="512734840" result="Passed" start-time="2026-12-04 20:41:46Z" end-time="2026-12-04 20:41:47Z" duration="0.832602" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[Saving results to: C:/Users/denis/AppData/LocalLow/Unity Technologies/Troll vs Elves 4 - VS01\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

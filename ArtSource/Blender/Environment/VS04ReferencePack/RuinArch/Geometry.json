@@ -1,0 +1,38 @@
+{
+  "RuinArch_LOD0": {
+    "triangles": 6800,
+    "vertices": 6566,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.15,
+      1.65,
+      3.656
+    ],
+    "min_z_m": 0.0
+  },
+  "RuinArch_LOD1": {
+    "triangles": 2620,
+    "vertices": 3248,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.129,
+      1.641,
+      3.663
+    ],
+    "min_z_m": 0.0
+  },
+  "RuinArch_LOD2": {
+    "triangles": 900,
+    "vertices": 1747,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      4.063,
+      1.603,
+      3.665
+    ],
+    "min_z_m": 0.0
+  }
+}

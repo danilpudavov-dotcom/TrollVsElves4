@@ -1,0 +1,38 @@
+{
+  "MossBoulder_LOD0": {
+    "triangles": 2200,
+    "vertices": 1927,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.382,
+      2.242,
+      1.487
+    ],
+    "min_z_m": 0.0
+  },
+  "MossBoulder_LOD1": {
+    "triangles": 850,
+    "vertices": 850,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.37,
+      2.255,
+      1.475
+    ],
+    "min_z_m": 0.0
+  },
+  "MossBoulder_LOD2": {
+    "triangles": 300,
+    "vertices": 387,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.329,
+      2.137,
+      1.459
+    ],
+    "min_z_m": 0.0
+  }
+}

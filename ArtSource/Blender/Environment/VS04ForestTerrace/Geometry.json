@@ -1,0 +1,182 @@
+{
+  "AncientOak_LOD0": {
+    "triangles": 4399,
+    "vertices": 2070,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      6.683,
+      4.113,
+      5.688
+    ],
+    "min_z_m": 0.0
+  },
+  "AncientOak_LOD1": {
+    "triangles": 1699,
+    "vertices": 720,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      6.558,
+      3.96,
+      5.673
+    ],
+    "min_z_m": 0.0
+  },
+  "AncientOak_LOD2": {
+    "triangles": 684,
+    "vertices": 213,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      6.152,
+      2.695,
+      4.884
+    ],
+    "min_z_m": 0.0
+  },
+  "GroveOak_LOD0": {
+    "triangles": 3899,
+    "vertices": 1820,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      6.104,
+      3.747,
+      5.195
+    ],
+    "min_z_m": 0.0
+  },
+  "GroveOak_LOD1": {
+    "triangles": 1459,
+    "vertices": 600,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      5.95,
+      3.617,
+      5.182
+    ],
+    "min_z_m": 0.0
+  },
+  "GroveOak_LOD2": {
+    "triangles": 684,
+    "vertices": 213,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 1,
+    "dimensions_m": [
+      5.619,
+      2.462,
+      4.462
+    ],
+    "min_z_m": 0.0
+  },
+  "YoungFir_LOD0": {
+    "triangles": 2600,
+    "vertices": 1280,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.153,
+      2.015,
+      4.839
+    ],
+    "min_z_m": 0.0
+  },
+  "YoungFir_LOD1": {
+    "triangles": 998,
+    "vertices": 479,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.166,
+      2.042,
+      4.836
+    ],
+    "min_z_m": 0.0
+  },
+  "YoungFir_LOD2": {
+    "triangles": 314,
+    "vertices": 137,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      3.005,
+      1.883,
+      4.506
+    ],
+    "min_z_m": 0.0
+  },
+  "OliveTree_LOD0": {
+    "triangles": 2700,
+    "vertices": 1165,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.408,
+      1.745,
+      4.963
+    ],
+    "min_z_m": 0.0
+  },
+  "OliveTree_LOD1": {
+    "triangles": 1106,
+    "vertices": 368,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.072,
+      1.622,
+      4.577
+    ],
+    "min_z_m": 0.0
+  },
+  "OliveTree_LOD2": {
+    "triangles": 1101,
+    "vertices": 366,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      2.072,
+      1.622,
+      4.577
+    ],
+    "min_z_m": 0.0
+  },
+  "LayeredFir_LOD0": {
+    "triangles": 3850,
+    "vertices": 1913,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      5.414,
+      2.856,
+      6.099
+    ],
+    "min_z_m": 0.0
+  },
+  "LayeredFir_LOD1": {
+    "triangles": 1510,
+    "vertices": 743,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      5.419,
+      2.827,
+      6.108
+    ],
+    "min_z_m": 0.0
+  },
+  "LayeredFir_LOD2": {
+    "triangles": 470,
+    "vertices": 223,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      5.381,
+      2.663,
+      6.091
+    ],
+    "min_z_m": 0.0
+  }
+}

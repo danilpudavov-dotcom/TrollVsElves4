@@ -14,15 +14,15 @@ ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "ArtSource/Blender/Environment"
 DELIVERY = ROOT / "VS01/Assets/_Game/Art/Environment"
 PALETTE = {
-    "oak": "#95603A", "oakdark": "#6C432E", "oaklight": "#BF894E", "cut": "#D49B5E",
+    "oak": "#9C663D", "oakdark": "#63402D", "oaklight": "#CF9857", "cut": "#DBAB6C",
     "ring": "#9B643C", "iron": "#3D4746", "gold": "#D3A14B", "bone": "#F0D8A4",
-    "stone": "#8D8190", "stonecool": "#736C84", "stonelight": "#A79AA1",
-    "dirt": "#AD7950", "dirtdeep": "#815B48", "sand": "#CF9C68",
-    "meadow": "#87A34D", "grass": "#739242", "grasslight": "#A6BA54", "moss": "#839544",
-    "oakleaf": "#698833", "oaklightleaf": "#94AD47", "oakdarkleaf": "#4E6F37",
-    "pine": "#356550", "pinelight": "#5D8A51", "pinedark": "#2D574A",
+    "stone": "#827985", "stonecool": "#655C73", "stonelight": "#B1A296",
+    "dirt": "#BA8452", "dirtdeep": "#805A43", "sand": "#D5AA70",
+    "meadow": "#819D43", "grass": "#6D8B3B", "grasslight": "#ACBB58", "moss": "#8A9B3D",
+    "oakleaf": "#658235", "oaklightleaf": "#9CAE48", "oakdarkleaf": "#416637",
+    "pine": "#376B48", "pinelight": "#759447", "pinedark": "#295440",
     "bush": "#67913B", "bud": "#DDB457", "white": "#FFF0C8", "flower": "#A88EC7",
-    "red": "#B75241", "redlight": "#D46A48", "shadecloth": "#8F4137",
+    "red": "#AD5438", "redlight": "#D47B4F", "shadecloth": "#783D30",
     "berry": "#D95650", "fungus": "#B95D40", "funguslight": "#E68B54",
     "leather": "#AF8251", "sack": "#C09C65", "rope": "#CEB686",
     "ice": "#5BC6C0", "icelight": "#A4EFE0", "icedark": "#409DA7",
@@ -49,8 +49,11 @@ def write_palette(path):
             slot = y // TILE * GRID + x // TILE
             base, shade = divmod(slot, len(SHADE))
             c = colors[min(base, len(colors)-1)]
-            value = SHADE[shade] * (1 + .040 * ((x % TILE)/(TILE-1)-.5)
-                                    - .036 * ((y % TILE)/(TILE-1)-.5))
+            u, v = (x % TILE)/(TILE-1), (y % TILE)/(TILE-1)
+            grain = math.sin(u * 18 + math.sin(v * 7) * .8)
+            brush = math.cos(8 * v + 3 * u) * math.cos(11 * u - 7 * v)
+            band = .035 * grain if base < 5 else .020 * brush
+            value = SHADE[shade] * (1 + .09 * (.5-v) + .038 * (u-.5) + band)
             rows.extend(min(255, round(n*value)) for n in c)
     path.write_bytes(b"\x89PNG\r\n\x1a\n" +
                      png_chunk(b"IHDR", struct.pack(">IIBBBBB", SIZE, SIZE, 8, 2, 0, 0, 0)) +
@@ -245,7 +248,12 @@ def plants(g, name):
         for i in range(7 if q==0 else 4 if q==1 else 3):
             a=i*2.39
             p=(.60*math.cos(a),.49*math.sin(a),.38+.10*math.sin(i*3))
-            g.bulb(p,(.65,.53,.49),"bush" if i%3 else "oaklightleaf",n,5,.18,True,a)
+            g.bulb(p,(.65,.53,.43),"bush" if i%3 else "oaklightleaf",n,5,.22,True,a)
+            for j in range((5, 2, 0)[q]):
+                b = a + (j-2)*.75
+                leaf = (p[0]+math.cos(b)*.36, p[1]+math.sin(b)*.35, p[2]+.32+(j%2)*.10)
+                g.bulb(leaf,(.29,.165,.075),("oakleaf","oaklightleaf","bush")[j%3],
+                       6,4,.20,True,b)
         if "berry" in name:
             for i in range(17 if q==0 else 6 if q==1 else 3):
                 a=i*2.39
@@ -268,6 +276,7 @@ def plants(g, name):
         for a in range(6):
             g.branch([transform((r,0,z),(0,0,0),a*1.03) for r,z in ((.91,0),(.60,.105),(.22,.32))],
                      [.03,.13,.20],"oakdark",6)
+            g.bulb(transform((.47,.05,.12),(0,0,0),a*1.03),(.22,.13,.09),"moss",6,4,.22,True,a)
         return
     if name=="fern":
         for j in range(6 if q==0 else 5):
@@ -449,6 +458,39 @@ def cliffs(g, name):
 def prop(g, name):
     q=g.detail
     rnd=g.seed
+    if name=="elf_start_stone":
+        g.rock((0,0,.01),(.92,.64,1.52),"stone",9,.14)
+        emblem=[(0,-.55,.46),(.01,-.54,1.17)]
+        g.branch(emblem,[.038,.017],"bone",6)
+        for side in (-1,1):
+            for z in (.65,.86):
+                g.branch([(0,-.55,z),(side*.12,-.55,z+.080),(side*.24,-.52,z+.14)],
+                         [.034,.031,.013],"bone",5)
+        for i in range(5):
+            a=i*2.39
+            g.bulb((.72*math.cos(a),.45*math.sin(a),.13),(.23,.18,.11),"moss",6,4,.20)
+        return
+    if name=="camp_fence":
+        for side in (-1,1):
+            x=side*1.14
+            g.rock((x,0,0),(.27,.29,.26),"stonecool",6,.21)
+            g.block((x,0,.61),(.27,.29,1.08),"oak",.043,(.021,side*.037,0))
+            g.block((x,-.018,.91),(.30,.30,.105),"rope",.022)
+        for z, sag in ((.49,.045),(.91,.065)):
+            for side in (-1,1):
+                g.beam((side*1.10,0,z),(0,0,z-sag),.106,.151,"oaklight",.032)
+        return
+    if name=="camp_pot":
+        for z,r,hue in ((.03,.22,"dirtdeep"),(.18,.36,"fungus"),(.48,.44,"fungus"),
+                        (.68,.35,"dirt"),(.75,.28,"oaklight"),(.79,.33,"cut"),(.80,.25,"dirtdeep")):
+            if z==.03:
+                outline=[]
+            outline.append([(math.cos(j*math.tau/12)*r,math.sin(j*math.tau/12)*r,z) for j in range(12)])
+        g.loft(outline,"dirt",True,[1,2,2,3,4,0])
+        for side in (-1,1):
+            g.branch([(side*.29,0,.68),(side*.52,0,.62),(side*.49,0,.46),(side*.39,0,.41)],
+                     [.047,.053,.051,.041],"oaklight",7)
+        return
     if name in ("ruin_gate","ruin_sanctuary","ruin_fallen_arc","ruin_moon_altar"):
         ancient_ruin(g,name)
         return
@@ -467,6 +509,15 @@ def prop(g, name):
                 g.block((1.28,.03,.76+.42*j),(.58-j*.08,.69,.39),"stone",.07,(0,0,j*.10))
             for i in range(8 if q==0 else 3):
                 g.bulb((-1.50+.34*i,-.37,2.1+min(i,6)*.18),(.19,.105,.17),"moss",6,4,.20)
+            for x in (-1.35,1.35):
+                for flank in (-1,1):
+                    g.beam((x+flank*.24,-.34,.62),(x+flank*.24,-.34,1.55),
+                           .085,.105,"stonelight",.022)
+                for i in range(4 if q==0 else 2):
+                    a=i*2.39
+                    p=(x+math.cos(a)*.56,math.sin(a)*.64,.02)
+                    g.rock(p,(.24,.19,.26),"stonecool",6,a)
+                    g.bulb((p[0],p[1],.21),(.23,.18,.085),"moss",6,4,.22,True,a)
         elif name=="ruin_pillar":
             for z,s in ((.14,.91),(.37,.72),(.60,.63)):
                 g.block((0,0,z),(s,s,.23),"stonelight",.06)
@@ -762,7 +813,7 @@ CATALOG = {
     "Props": ("ruin_arch","ruin_pillar","ruin_wall","ruin_gate","ruin_sanctuary",
              "ruin_fallen_arc","ruin_moon_altar","rune_stone","crystals","ore",
              "log","firewood","torch","brazier","lantern_wood","lantern_stone","banner_elf","banner_troll",
-             "crate","barrel","sack","curbs","campfire"),
+             "crate","barrel","sack","curbs","campfire","elf_start_stone","camp_fence","camp_pot"),
     "Landmarks": ("troll_hut","shared_market")
 }
 GENERATE = {"Terrain": cliffs, "Vegetation": plants, "Props": prop, "Landmarks": landmark}
@@ -795,7 +846,7 @@ def create_object(name, g, collection, material):
 
 def build():
     name = "Troll vs Elves 4 · VS04 Environment Kit"
-    target=SOURCE/"TVE_Map_Environment.blend"
+    target=SOURCE/"TVE_Map_Environment_Refit.blend"
     current=Path(bpy.data.filepath) if bpy.data.filepath else None
     retry = bpy.context.scene.name == name and (not current or current==target)
     if not retry and (current or set(bpy.data.objects.keys()) != {"Camera","Cube","Light"}):

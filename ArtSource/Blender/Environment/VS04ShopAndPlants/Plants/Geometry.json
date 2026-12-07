@@ -1,0 +1,218 @@
+{
+  "MeadowTuft_LOD0": {
+    "triangles": 340,
+    "vertices": 306,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.535,
+      0.472,
+      0.253
+    ],
+    "min_z_m": 0.0
+  },
+  "MeadowTuft_LOD1": {
+    "triangles": 132,
+    "vertices": 132,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.494,
+      0.418,
+      0.242
+    ],
+    "min_z_m": 0.0
+  },
+  "MeadowTuft_LOD2": {
+    "triangles": 48,
+    "vertices": 54,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.464,
+      0.339,
+      0.234
+    ],
+    "min_z_m": 0.0
+  },
+  "BroadSedge_LOD0": {
+    "triangles": 260,
+    "vertices": 234,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.733,
+      0.56,
+      0.613
+    ],
+    "min_z_m": 0.0
+  },
+  "BroadSedge_LOD1": {
+    "triangles": 108,
+    "vertices": 108,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.733,
+      0.53,
+      0.588
+    ],
+    "min_z_m": 0.0
+  },
+  "BroadSedge_LOD2": {
+    "triangles": 48,
+    "vertices": 54,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.733,
+      0.442,
+      0.567
+    ],
+    "min_z_m": 0.0
+  },
+  "WoodlandFern_LOD0": {
+    "triangles": 928,
+    "vertices": 1008,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.891,
+      1.062,
+      0.542
+    ],
+    "min_z_m": 0.0
+  },
+  "WoodlandFern_LOD1": {
+    "triangles": 456,
+    "vertices": 504,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.891,
+      0.885,
+      0.544
+    ],
+    "min_z_m": 0.0
+  },
+  "WoodlandFern_LOD2": {
+    "triangles": 224,
+    "vertices": 252,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.891,
+      0.885,
+      0.545
+    ],
+    "min_z_m": 0.0
+  },
+  "GreenRosette_LOD0": {
+    "triangles": 280,
+    "vertices": 252,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.703,
+      0.58,
+      0.212
+    ],
+    "min_z_m": 0.0
+  },
+  "GreenRosette_LOD1": {
+    "triangles": 108,
+    "vertices": 108,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.703,
+      0.58,
+      0.215
+    ],
+    "min_z_m": 0.0
+  },
+  "GreenRosette_LOD2": {
+    "triangles": 48,
+    "vertices": 54,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.672,
+      0.58,
+      0.18
+    ],
+    "min_z_m": 0.0
+  },
+  "IvoryBlossoms_LOD0": {
+    "triangles": 240,
+    "vertices": 280,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.468,
+      0.658,
+      0.415
+    ],
+    "min_z_m": 0.0
+  },
+  "IvoryBlossoms_LOD1": {
+    "triangles": 150,
+    "vertices": 175,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.468,
+      0.658,
+      0.415
+    ],
+    "min_z_m": 0.0
+  },
+  "IvoryBlossoms_LOD2": {
+    "triangles": 90,
+    "vertices": 105,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.468,
+      0.571,
+      0.38
+    ],
+    "min_z_m": 0.0
+  },
+  "GoldenBlossoms_LOD0": {
+    "triangles": 240,
+    "vertices": 280,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.691,
+      0.652,
+      0.348
+    ],
+    "min_z_m": 0.0
+  },
+  "GoldenBlossoms_LOD1": {
+    "triangles": 150,
+    "vertices": 175,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.691,
+      0.526,
+      0.348
+    ],
+    "min_z_m": 0.0
+  },
+  "GoldenBlossoms_LOD2": {
+    "triangles": 90,
+    "vertices": 105,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.691,
+      0.51,
+      0.348
+    ],
+    "min_z_m": 0.0
+  }
+}

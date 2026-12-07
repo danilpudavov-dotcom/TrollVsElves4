@@ -1,0 +1,38 @@
+{
+  "RuinPillar_LOD0": {
+    "triangles": 3000,
+    "vertices": 2879,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.92,
+      0.737,
+      1.864
+    ],
+    "min_z_m": 0.0
+  },
+  "RuinPillar_LOD1": {
+    "triangles": 1150,
+    "vertices": 1358,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.907,
+      0.758,
+      1.871
+    ],
+    "min_z_m": 0.0
+  },
+  "RuinPillar_LOD2": {
+    "triangles": 400,
+    "vertices": 694,
+    "uv_layers": 1,
+    "degenerate_uv_triangles": 0,
+    "dimensions_m": [
+      0.888,
+      0.723,
+      1.842
+    ],
+    "min_z_m": 0.0
+  }
+}

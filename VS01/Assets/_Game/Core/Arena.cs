@@ -21,7 +21,16 @@ namespace Vs01
 
         public bool TryMerchant(Merchant merchant, out Vector2 position)
         {
-            var offset = FullMap ? TrollSpawn - new Vector2(1, -33) : Vector2.zero;
+            if (merchant < Merchant.Smith || merchant > Merchant.Artifacts)
+            {
+                position = default;
+                return false;
+            }
+            if (FullMap)
+            {
+                position = ShopCenter + new Vector2((1 - (int)merchant) * 3.8f, -2.75f);
+                return true;
+            }
             position = merchant switch
             {
                 Merchant.Smith => new Vector2(-5, -35),
@@ -29,9 +38,10 @@ namespace Vs01
                 Merchant.Artifacts => new Vector2(7, -35),
                 _ => default
             };
-            position += offset;
-            return merchant >= Merchant.Smith && merchant <= Merchant.Artifacts;
+            return true;
         }
+
+        public Vector2 ShopCenter => TrollSpawn + new Vector2(0, FullMap ? -6.75f : -4f);
 
         public Rect Footprint(Vector2Int cell, Vector2Int size, float meters) =>
             new Rect(cell.x * meters, cell.y * meters, size.x * meters, size.y * meters);

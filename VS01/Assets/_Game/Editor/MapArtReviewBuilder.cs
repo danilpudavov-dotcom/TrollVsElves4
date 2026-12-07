@@ -237,15 +237,9 @@ namespace Vs01
         private static void AddLighting()
         {
             var obj = new GameObject("Sun · warm daylight");
-            obj.transform.rotation = Quaternion.Euler(48, -32, 0);
             var sun = obj.AddComponent<Light>();
             sun.type = LightType.Directional;
-            sun.color = new Color(1f, .93f, .83f);
-            sun.intensity = 1.57f;
-            sun.shadows = LightShadows.Soft;
-            RenderSettings.sun = sun;
-            RenderSettings.ambientMode = AmbientMode.Flat;
-            RenderSettings.ambientLight = new Color(.49f, .55f, .62f);
+            VS04Daylight.Apply(sun);
         }
 
         private static void ValidateReview(Arena map, MapEnvironment environment, MapEnvironmentKit kit, int generatedMeshes)

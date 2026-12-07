@@ -20,9 +20,9 @@ namespace Vs01
         {
             yield return SceneManager.LoadSceneAsync("GameMap");
             yield return null;
-            var patch=Object.FindAnyObjectByType<OakGroveStudy>();
+            var controller=Object.FindAnyObjectByType<MatchController>();
+            var patch=controller.GetComponent<OakGroveStudy>();
             Assert.That(patch,Is.Not.Null);
-            var controller=patch.GetComponent<MatchController>();
             var match=(MatchSimulation)typeof(MatchController).GetField("match",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(controller);
             var view=typeof(MatchController).GetField("view",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(controller);
             var camera=controller.transform.Find("Isometric Camera").GetComponent<Camera>();

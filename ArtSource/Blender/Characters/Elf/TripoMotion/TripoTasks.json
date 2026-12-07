@@ -1,0 +1,66 @@
+{
+  "Run": {
+    "retarget_task": "01a251bd-910c-7de3-901e-3774d0c03497",
+    "file": "Run.glb",
+    "preset": "preset:biped:run"
+  },
+  "Idle": {
+    "retarget_task": "01a251be-3ae9-7678-a534-9ecc755f4e71",
+    "file": "Idle.glb",
+    "preset": "preset:biped:idle"
+  },
+  "Walk": {
+    "retarget_task": "01a251be-8939-7a45-8227-19a87f9f68ae",
+    "file": "Walk.glb",
+    "preset": "preset:biped:walk"
+  },
+  "Hit": {
+    "retarget_task": "01a251c4-60ca-7a24-978c-cc82d9643cdc",
+    "preset": "preset:biped:hit_to_body_01",
+    "file": "Hit.glb"
+  },
+  "Death": {
+    "retarget_task": "01a251bf-16c7-7671-b68b-06cd30dbb492",
+    "file": "Death.glb",
+    "preset": "preset:biped:fall"
+  },
+  "Victory": {
+    "retarget_task": "01a251bf-321f-75c2-b5bd-b498f3f59717",
+    "file": "Victory.glb",
+    "preset": "preset:biped:victory_celebration"
+  },
+  "Defeat": {
+    "retarget_task": "01a251bf-4d46-7b4d-9382-6a0c4389ce3a",
+    "file": "Defeat.glb",
+    "preset": "preset:biped:defeat_02"
+  },
+  "Build": {
+    "retarget_task": "01a251bf-8550-7d2f-b417-2bddd7ba76a4",
+    "generated_task": "01a251bf-68af-78ed-b78e-a4a05ddc2bba",
+    "motion_id": "01a251bf-78c6-76f5-8c8c-fd334ff4788f",
+    "file": "Build.glb"
+  },
+  "Repair": {
+    "retarget_task": "01a251bf-a3b1-79ff-ad45-11051af05e5a",
+    "generated_task": "01a251bf-93c9-7871-b28b-63237cbf8bea",
+    "motion_id": "01a251bf-a0aa-719f-93b0-c94c7ad8096b",
+    "file": "Repair.glb"
+  },
+  "Dash": {
+    "retarget_task": "01a251c0-010a-7a6e-8812-6234fe3224b6",
+    "generated_task": "01a251bf-f0b4-77f1-9476-c5e9d8c96896",
+    "motion_id": "01a251bf-fefd-7ad9-baee-7ab64687c952",
+    "file": "Dash.glb"
+  },
+  "Respawn": {
+    "retarget_task": "01a251c0-1fc9-77c3-b8de-250141aa060d",
+    "generated_task": "01a251c0-0fd3-7b62-83b7-1ed21316c5ee",
+    "motion_id": "01a251c0-1b77-7d5d-a9e2-1a099b235c10",
+    "file": "Respawn.glb"
+  },
+  "Hit_HurtPreset": {
+    "retarget_task": "01a251be-ee6c-7a14-aa7c-18e756ef15f5",
+    "file": "Hit_HurtPreset.glb",
+    "preset": "preset:biped:hurt"
+  }
+}
